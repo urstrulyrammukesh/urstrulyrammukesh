@@ -96,6 +96,13 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
   <a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="https://leetcard.jacoblin.cool/urstrulyrammukesh96?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" /></a>
 </p>
 
+### 🏅 LeetCode badges
+
+<p align="center">
+  <a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="assets/leetcode-quest-badge.png" width="96" alt="LeetCode Algorithm Deconstructor badge" /></a>
+</p>
+<p align="center"><b>Algorithm Deconstructor</b>: completed LeetCode's Data Structures &amp; Algorithms Quest (35/35 levels), Dec 2026</p>
+
 ## 📊 GitHub stats
 
 <p align="center">
