@@ -50,6 +50,7 @@ flowchart LR
 | Project | Description | Stack |
 |---------|-------------|-------|
 | [**Clinora**](https://github.com/urstrulyrammukesh/clinora) · *Founder* | Health platform: book real doctors with online payment, video visits & printable prescriptions, reminders by push/SMS/WhatsApp, encrypted health records, clinic queues & teams, WhatsApp assistant, smart map with travel times & live location, 139 languages · security audit (9 fixes), 2FA, 45 tests, CodeQL | HTML · JavaScript · Python · AI |
+| [**Pet Rescue Obby**](https://github.com/urstrulyrammukesh/pet-rescue-obby) · *[play on Roblox](https://www.roblox.com/games/92687375362911/Pet-rescue-obby)* | My first Roblox game: an 8-stage obby where each rescued pet follows you; course built from code at runtime, moving platforms, checkpoints, speedrun timer, DataStore saving | Luau · Roblox |
 | [**cybersecurity-journey**](https://github.com/urstrulyrammukesh/cybersecurity-journey) | My path into cybersecurity: networking, Linux and OWASP notes, lab log, CTF write-ups, a password strength checker and a security-headers grader | Python · Security |
 | [**log-analyzer**](https://github.com/urstrulyrammukesh/log-analyzer) | Blue-team tool: finds brute force, scanners, SQL injection, XSS and Log4Shell in web & SSH logs, mapped to MITRE ATT&CK | Python · Security |
 | [**Leetcode-**](https://github.com/urstrulyrammukesh/Leetcode-) | 233 LeetCode and DSA solutions in Python across 14 topics, each with its own tests (run by GitHub Actions) | Python |
