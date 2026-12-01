@@ -53,7 +53,7 @@ flowchart LR
 | [**Pet Rescue Obby**](https://github.com/urstrulyrammukesh/pet-rescue-obby) · *[play on Roblox](https://www.roblox.com/games/92687375362911/Pet-rescue-obby)* | My first Roblox game: a 12-stage obby where rescued pets follow you and give powers; course built from code at runtime (snowballs, rising lava, low gravity, dark cave), coins and a pet-skin shop, daily rewards, Hard Mode, global leaderboards, DataStore saving | Luau · Roblox |
 | [**cybersecurity-journey**](https://github.com/urstrulyrammukesh/cybersecurity-journey) | My path into cybersecurity: networking, Linux and OWASP notes, lab log, CTF write-ups, a password strength checker and a security-headers grader | Python · Security |
 | [**log-analyzer**](https://github.com/urstrulyrammukesh/log-analyzer) | Blue-team tool: finds brute force, scanners, SQL injection, XSS and Log4Shell in web & SSH logs, mapped to MITRE ATT&CK | Python · Security |
-| [**Leetcode-**](https://github.com/urstrulyrammukesh/Leetcode-) | 268 LeetCode and DSA solutions in Python across 14 topics, each with its own tests (run by GitHub Actions) | Python |
+| [**Leetcode-**](https://github.com/urstrulyrammukesh/Leetcode-) | 298 LeetCode and DSA solutions in Python across 14 topics, each with its own tests (run by GitHub Actions) | Python |
 
 ## 🛠️ Skills
 
