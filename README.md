@@ -119,8 +119,19 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
 
 <p align="center">
   <a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="assets/leetcode-quest-badge.png" width="96" alt="LeetCode Algorithm Deconstructor badge" /></a>
+  <a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="assets/leetcode-quest-data.png" width="96" alt="LeetCode Data Navigator badge" /></a>
+  <a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="assets/leetcode-quest-architecture.png" width="96" alt="LeetCode Architecture Builder badge" /></a>
+  <a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="assets/leetcode-quest-math.png" width="96" alt="LeetCode Mathematical Insight badge" /></a>
 </p>
-<p align="center"><b>Algorithm Deconstructor</b>: completed 5 LeetCode Quests: Data Structures &amp; Algorithms (35/35), Database (5/5), System &amp; Software Design (5/5), Maths (7/7) and the 2026 Spring Sprint (9/9), Dec 2026</p>
+
+| Badge | Earned for | Date |
+|---|---|---|
+| **Algorithm Deconstructor** | Data Structures &amp; Algorithms Quest (35/35) | Dec 2026 |
+| **Data Navigator** | Database Quest (5/5, 19 SQL problems) | Dec 2026 |
+| **Architecture Builder** | System &amp; Software Design Quest (5/5) | Dec 2026 |
+| **Mathematical Insight** | Maths Quest (7/7) | Dec 2026 |
+
+<p align="center">Also completed the <b>2026 Spring Sprint</b> quest (9/9).</p>
 
 ## 📊 GitHub stats
 
