@@ -30,6 +30,8 @@
 
 ---
 
+<p align="center"><img src="assets/hud-strip.svg" width="100%" alt="Surveillance HUD: target acquired, tracking active" /></p>
+
 ## 🧑‍💻 About me
 
 - 🎓 B.Tech in **Computer Science & Engineering** at **National Institute of Technology (NIT) Srinagar**
@@ -115,6 +117,8 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
 <p align="center">
   <a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="https://leetcard.jacoblin.cool/urstrulyrammukesh96?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" /></a>
 </p>
+
+<p align="center"><img src="assets/hud-strip.svg" width="100%" alt="" /></p>
 
 ## 🏆 Achievements & badges
 
