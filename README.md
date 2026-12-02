@@ -169,6 +169,9 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
   <a href="https://ctftime.org"><img src="https://img.shields.io/badge/CTFtime-CTFs-DC2626?style=flat-square&logo=ctftime&logoColor=white" alt="CTFtime" /></a>
   <a href="https://www.netacad.com"><img src="https://img.shields.io/badge/Cisco-NetAcad-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco NetAcad" /></a>
   <a href="https://www.coursera.org"><img src="https://img.shields.io/badge/Coursera-courses-0056D2?style=flat-square&logo=coursera&logoColor=white" alt="Coursera" /></a>
+  <a href="https://bugcrowd.com"><img src="https://img.shields.io/badge/Bugcrowd-bug%20bounty-F26822?style=flat-square&logo=bugcrowd&logoColor=white" alt="Bugcrowd" /></a>
+  <a href="https://internshala.com"><img src="https://img.shields.io/badge/Internshala-internships-008BDC?style=flat-square&logoColor=white" alt="Internshala" /></a>
+  <a href="https://wellfound.com"><img src="https://img.shields.io/badge/Wellfound-startup%20jobs-000000?style=flat-square&logo=wellfound&logoColor=white" alt="Wellfound" /></a>
 </p>
 
 <p align="center">Also completed the <b>2026 Spring Sprint</b> quest (9/9) · <a href="https://github.com/urstrulyrammukesh/Leetcode-">559 LeetCode solutions</a> · <a href="https://app.hackthebox.com/public/users/2666941">Hack The Box profile</a> · <a href="https://tryhackme.com/p/urstrulyrammukesh">TryHackMe profile</a></p>
