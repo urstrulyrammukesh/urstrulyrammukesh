@@ -116,30 +116,23 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
   <a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="https://leetcard.jacoblin.cool/urstrulyrammukesh96?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" /></a>
 </p>
 
-### 🏅 LeetCode badges
+## 🏆 Achievements & badges
 
-<p align="center">
-  <a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="assets/leetcode-quest-badge.png" width="96" alt="LeetCode Algorithm Deconstructor badge" /></a>
-  <a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="assets/leetcode-quest-data.png" width="96" alt="LeetCode Data Navigator badge" /></a>
-  <a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="assets/leetcode-quest-architecture.png" width="96" alt="LeetCode Architecture Builder badge" /></a>
-  <a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="assets/leetcode-quest-math.png" width="96" alt="LeetCode Mathematical Insight badge" /></a>
-</p>
+<table align="center">
+  <tr>
+    <th colspan="4">LeetCode Quest badges</th>
+    <th>Hack The Box</th>
+  </tr>
+  <tr align="center">
+    <td><a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="assets/leetcode-quest-badge.png" width="88" alt="Algorithm Deconstructor badge" /></a><br><b>Algorithm Deconstructor</b><br><sub>DSA Quest 35/35</sub></td>
+    <td><a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="assets/leetcode-quest-data.png" width="88" alt="Data Navigator badge" /></a><br><b>Data Navigator</b><br><sub>Database Quest 5/5</sub></td>
+    <td><a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="assets/leetcode-quest-architecture.png" width="88" alt="Architecture Builder badge" /></a><br><b>Architecture Builder</b><br><sub>System Design Quest 5/5</sub></td>
+    <td><a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="assets/leetcode-quest-math.png" width="88" alt="Mathematical Insight badge" /></a><br><b>Mathematical Insight</b><br><sub>Maths Quest 7/7</sub></td>
+    <td><a href="https://app.hackthebox.com/public/users/2666941"><img src="https://img.shields.io/badge/HTB-Lvl%2016-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" alt="Hack The Box level 16" /></a><br><b>Apprentice</b><br><sub>HTB rank · badges coming soon</sub></td>
+  </tr>
+</table>
 
-| Badge | Earned for | Date |
-|---|---|---|
-| **Algorithm Deconstructor** | Data Structures &amp; Algorithms Quest (35/35) | Dec 2026 |
-| **Data Navigator** | Database Quest (5/5, 19 SQL problems) | Dec 2026 |
-| **Architecture Builder** | System &amp; Software Design Quest (5/5) | Dec 2026 |
-| **Mathematical Insight** | Maths Quest (7/7) | Dec 2026 |
-
-<p align="center">Also completed the <b>2026 Spring Sprint</b> quest (9/9).</p>
-
-### 🟩 Hack The Box
-
-<p align="center"><a href="https://app.hackthebox.com/public/users/2666941"><img src="https://img.shields.io/badge/Hack%20The%20Box-urstrulyrammukesh-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box profile" /></a>
-<img src="https://img.shields.io/badge/Level-16-9FEF00?style=for-the-badge" alt="Level 16" />
-<img src="https://img.shields.io/badge/Rank-Apprentice-9FEF00?style=for-the-badge" alt="Rank Apprentice" /></p>
-<p align="center">Just starting on HTB machines. Badges will appear here as I earn them.</p>
+<p align="center">Also completed the <b>2026 Spring Sprint</b> quest (9/9) · <a href="https://github.com/urstrulyrammukesh/Leetcode-">559 LeetCode solutions</a> · <a href="https://app.hackthebox.com/public/users/2666941">Hack The Box profile</a></p>
 
 ## 📊 GitHub stats
 
