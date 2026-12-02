@@ -132,6 +132,8 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
   </tr>
 </table>
 
+<p align="center"><a href="https://labs.hackthebox.com/achievement/sherlock/2666941/631"><img src="https://labs.hackthebox.com/achievement/sherlock/preview/2666941/631.png" width="420" alt="Solved Brutus Sherlock on Hack The Box" /></a><br><sub>Hack The Box: solved the <b>Brutus</b> Sherlock (SSH brute-force investigation), player #43250 to solve it</sub></p>
+
 <p align="center">Also completed the <b>2026 Spring Sprint</b> quest (9/9) · <a href="https://github.com/urstrulyrammukesh/Leetcode-">559 LeetCode solutions</a> · <a href="https://app.hackthebox.com/public/users/2666941">Hack The Box profile</a></p>
 
 ## 📊 GitHub stats
