@@ -12,7 +12,7 @@
   <a href="https://github.com/urstrulyrammukesh/log-analyzer"><img src="https://img.shields.io/badge/log--analyzer-repo-334155?style=flat-square&logo=python&logoColor=white" alt="log-analyzer repo" /></a>
   <a href="https://github.com/urstrulyrammukesh/cybersecurity-journey"><img src="https://img.shields.io/badge/cybersecurity--journey-repo-334155?style=flat-square&logo=hackthebox&logoColor=white" alt="cybersecurity-journey repo" /></a>
   <a href="https://github.com/urstrulyrammukesh/learning-from-the-greats"><img src="https://img.shields.io/badge/learning--from--the--greats-repo-334155?style=flat-square&logo=github&logoColor=white" alt="learning-from-the-greats repo" /></a>
-  <a href="https://github.com/urstrulyrammukesh/Leetcode-"><img src="https://img.shields.io/badge/LeetCode-539%20solutions-f89f1b?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode 539 solutions" /></a>
+  <a href="https://github.com/urstrulyrammukesh/Leetcode-"><img src="https://img.shields.io/badge/LeetCode-559%20solutions-f89f1b?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode 559 solutions" /></a>
   <a href="https://www.roblox.com/games/92687375362911/Pet-rescue-obby"><img src="https://img.shields.io/badge/Pet%20Rescue%20Obby-play-e11d48?style=flat-square&logo=roblox&logoColor=white" alt="Pet Rescue Obby play" /></a>
   <a href="https://github.com/urstrulyrammukesh/?tab=repositories"><img src="https://img.shields.io/badge/All%20repos-list-111827?style=flat-square&logo=github&logoColor=white" alt="All repos list" /></a>
 </p>
@@ -72,7 +72,7 @@ flowchart LR
 | [**learning-from-the-greats**](https://github.com/urstrulyrammukesh/learning-from-the-greats) | Notes from studying 25 top GitHub creators, 11 original project ideas built from their lessons, and **tinychat**: a small, secure-by-default chat server with tests | Python · asyncio |
 | [**cybersecurity-journey**](https://github.com/urstrulyrammukesh/cybersecurity-journey) | My path into cybersecurity: networking, Linux and OWASP notes, lab log, CTF write-ups, a password strength checker and a security-headers grader | Python · Security |
 | [**log-analyzer**](https://github.com/urstrulyrammukesh/log-analyzer) | Blue-team tool: finds brute force, scanners, SQL injection, XSS and Log4Shell in web & SSH logs, mapped to MITRE ATT&CK | Python · Security |
-| [**Leetcode-**](https://github.com/urstrulyrammukesh/Leetcode-) | 520 LeetCode and DSA solutions in Python across 14 topics plus 19 SQL solutions, each with its own tests (run by GitHub Actions) | Python · SQL |
+| [**Leetcode-**](https://github.com/urstrulyrammukesh/Leetcode-) | 540 LeetCode and DSA solutions in Python across 14 topics plus 19 SQL solutions, each with its own tests (run by GitHub Actions) | Python · SQL |
 
 ## 🛠️ Skills
 
@@ -120,7 +120,7 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
 <p align="center">
   <a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="assets/leetcode-quest-badge.png" width="96" alt="LeetCode Algorithm Deconstructor badge" /></a>
 </p>
-<p align="center"><b>Algorithm Deconstructor</b>: completed LeetCode's Data Structures &amp; Algorithms Quest (35/35 levels) and the Database Quest (5/5 levels, 19 SQL problems), Dec 2026</p>
+<p align="center"><b>Algorithm Deconstructor</b>: completed 5 LeetCode Quests: Data Structures &amp; Algorithms (35/35), Database (5/5), System &amp; Software Design (5/5), Maths (7/7) and the 2026 Spring Sprint (9/9), Dec 2026</p>
 
 ## 📊 GitHub stats
 
