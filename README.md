@@ -157,6 +157,20 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
   </tr>
 </table>
 
+<h3 align="center">🧭 Platforms I train on</h3>
+<p align="center">
+  <a href="https://tryhackme.com/p/urstrulyrammukesh"><img src="https://img.shields.io/badge/TryHackMe-Level%204-C11111?style=flat-square&logo=tryhackme&logoColor=white" alt="TryHackMe level 4" /></a>
+  <a href="https://app.hackthebox.com/public/users/2666941"><img src="https://img.shields.io/badge/Hack%20The%20Box-Level%2017-111927?style=flat-square&logo=hackthebox&logoColor=white" alt="Hack The Box level 17" /></a>
+  <a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="https://img.shields.io/badge/LeetCode-559%20solved-F89F1B?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode 559 solved" /></a>
+  <a href="https://www.codechef.com/users/suave_dear_45"><img src="https://img.shields.io/badge/CodeChef-profile-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+  <a href="https://letsdefend.io"><img src="https://img.shields.io/badge/LetsDefend-SOC%20training-2B6CB0?style=flat-square&logo=hackthebox&logoColor=white" alt="LetsDefend" /></a>
+  <a href="https://cyberdefenders.org"><img src="https://img.shields.io/badge/CyberDefenders-blue%20team-0F766E?style=flat-square&logo=shield&logoColor=white" alt="CyberDefenders" /></a>
+  <a href="https://portswigger.net/web-security"><img src="https://img.shields.io/badge/PortSwigger-Web%20Security%20Academy-FF6633?style=flat-square&logo=burpsuite&logoColor=white" alt="PortSwigger Web Security Academy" /></a>
+  <a href="https://ctftime.org"><img src="https://img.shields.io/badge/CTFtime-CTFs-DC2626?style=flat-square&logo=ctftime&logoColor=white" alt="CTFtime" /></a>
+  <a href="https://www.netacad.com"><img src="https://img.shields.io/badge/Cisco-NetAcad-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco NetAcad" /></a>
+  <a href="https://www.coursera.org"><img src="https://img.shields.io/badge/Coursera-courses-0056D2?style=flat-square&logo=coursera&logoColor=white" alt="Coursera" /></a>
+</p>
+
 <p align="center">Also completed the <b>2026 Spring Sprint</b> quest (9/9) · <a href="https://github.com/urstrulyrammukesh/Leetcode-">559 LeetCode solutions</a> · <a href="https://app.hackthebox.com/public/users/2666941">Hack The Box profile</a> · <a href="https://tryhackme.com/p/urstrulyrammukesh">TryHackMe profile</a></p>
 
 ## 📊 GitHub stats
