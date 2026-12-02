@@ -15,7 +15,7 @@
   <a href="https://github.com/urstrulyrammukesh/declassified-intel-archive"><img src="https://img.shields.io/badge/declassified--intel--archive-repo-334155?style=flat-square&logo=github&logoColor=white" alt="declassified-intel-archive repo" /></a>
   <a href="https://github.com/urstrulyrammukesh/cyberdefenders-writeups"><img src="https://img.shields.io/badge/cyberdefenders--writeups-repo-0F766E?style=flat-square&logo=github&logoColor=white" alt="cyberdefenders-writeups repo" /></a>
   <a href="https://github.com/urstrulyrammukesh/learning-from-the-greats"><img src="https://img.shields.io/badge/learning--from--the--greats-repo-334155?style=flat-square&logo=github&logoColor=white" alt="learning-from-the-greats repo" /></a>
-  <a href="https://github.com/urstrulyrammukesh/Leetcode-"><img src="https://img.shields.io/badge/LeetCode-559%20solutions-f89f1b?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode 559 solutions" /></a>
+  <a href="https://github.com/urstrulyrammukesh/Leetcode-"><img src="https://img.shields.io/badge/LeetCode-561%20solutions-f89f1b?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode 561 solutions" /></a>
   <a href="https://www.roblox.com/games/92687375362911/Pet-rescue-obby"><img src="https://img.shields.io/badge/Pet%20Rescue%20Obby-play-e11d48?style=flat-square&logo=roblox&logoColor=white" alt="Pet Rescue Obby play" /></a>
   <a href="https://app.hackthebox.com/public/users/2666941"><img src="https://img.shields.io/badge/Hack%20The%20Box-Lvl%2017%20Apprentice-9FEF00?style=flat-square&logo=hackthebox&logoColor=black" alt="Hack The Box level 17 Apprentice" /></a>
   <a href="https://tryhackme.com/p/urstrulyrammukesh"><img src="https://img.shields.io/badge/TryHackMe-Lvl%204%20%C2%B7%204%20badges-C11111?style=flat-square&logo=tryhackme&logoColor=white" alt="TryHackMe level 4, 4 badges" /></a>
@@ -163,7 +163,7 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
 <p align="center">
   <a href="https://tryhackme.com/p/urstrulyrammukesh"><img src="https://img.shields.io/badge/TryHackMe-Level%204-C11111?style=flat-square&logo=tryhackme&logoColor=white" alt="TryHackMe level 4" /></a>
   <a href="https://app.hackthebox.com/public/users/2666941"><img src="https://img.shields.io/badge/Hack%20The%20Box-Level%2017-111927?style=flat-square&logo=hackthebox&logoColor=white" alt="Hack The Box level 17" /></a>
-  <a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="https://img.shields.io/badge/LeetCode-559%20solved-F89F1B?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode 559 solved" /></a>
+  <a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="https://img.shields.io/badge/LeetCode-561%20solved-F89F1B?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode 561 solved" /></a>
   <a href="https://www.codechef.com/users/suave_dear_45"><img src="https://img.shields.io/badge/CodeChef-profile-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef" /></a>
   <a href="https://letsdefend.io"><img src="https://img.shields.io/badge/LetsDefend-SOC%20training-2B6CB0?style=flat-square&logo=hackthebox&logoColor=white" alt="LetsDefend" /></a>
   <a href="https://github.com/urstrulyrammukesh/cyberdefenders-writeups"><img src="https://img.shields.io/badge/CyberDefenders-15%20solved-0F766E?style=flat-square&logo=shield&logoColor=white" alt="CyberDefenders" /></a>
@@ -177,7 +177,7 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
   <a href="https://unstop.com"><img src="https://img.shields.io/badge/Unstop-competitions%20%26%20hackathons-1C4980?style=flat-square&logoColor=white" alt="Unstop" /></a>
 </p>
 
-<p align="center">Also completed the <b>2026 Spring Sprint</b> quest (9/9) · <a href="https://github.com/urstrulyrammukesh/Leetcode-">559 LeetCode solutions</a> · <a href="https://app.hackthebox.com/public/users/2666941">Hack The Box profile</a> · <a href="https://tryhackme.com/p/urstrulyrammukesh">TryHackMe profile</a></p>
+<p align="center">Also completed the <b>2026 Spring Sprint</b> quest (9/9) · <a href="https://github.com/urstrulyrammukesh/Leetcode-">561 LeetCode solutions</a> · <a href="https://app.hackthebox.com/public/users/2666941">Hack The Box profile</a> · <a href="https://tryhackme.com/p/urstrulyrammukesh">TryHackMe profile</a></p>
 
 ## 📊 GitHub stats
 
