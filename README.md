@@ -30,7 +30,7 @@
 
 ---
 
-<p align="center"><img src="assets/hud-strip.svg" width="100%" alt="Surveillance HUD: target acquired, tracking active" /></p>
+<p align="center"><img src="assets/hud-motion.gif" width="100%" alt="Surveillance HUD screens in motion" /></p>
 
 ## 🧑‍💻 About me
 
