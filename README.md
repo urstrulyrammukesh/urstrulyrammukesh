@@ -164,6 +164,7 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
   <a href="https://app.hackthebox.com/public/users/2666941"><img src="https://img.shields.io/badge/Hack%20The%20Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box" /></a>
   <a href="https://www.instagram.com/urstrulyrammukesh"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://www.youtube.com/@urstrulyrammukeshz"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://x.com/UrstrulyrammukZ"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
 <p align="center"><i>Ram Mukesh Yadav · CSE @ NIT Srinagar · Aspiring Cybersecurity Engineer · always learning, always building</i></p>
