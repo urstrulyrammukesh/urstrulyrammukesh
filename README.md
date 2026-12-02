@@ -17,6 +17,7 @@
   <a href="https://github.com/urstrulyrammukesh/Leetcode-"><img src="https://img.shields.io/badge/LeetCode-559%20solutions-f89f1b?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode 559 solutions" /></a>
   <a href="https://www.roblox.com/games/92687375362911/Pet-rescue-obby"><img src="https://img.shields.io/badge/Pet%20Rescue%20Obby-play-e11d48?style=flat-square&logo=roblox&logoColor=white" alt="Pet Rescue Obby play" /></a>
   <a href="https://app.hackthebox.com/public/users/2666941"><img src="https://img.shields.io/badge/Hack%20The%20Box-Lvl%2017%20Apprentice-9FEF00?style=flat-square&logo=hackthebox&logoColor=black" alt="Hack The Box level 17 Apprentice" /></a>
+  <a href="https://tryhackme.com/p/urstrulyrammukesh"><img src="https://img.shields.io/badge/TryHackMe-Lvl%204%20%C2%B7%204%20badges-C11111?style=flat-square&logo=tryhackme&logoColor=white" alt="TryHackMe level 4, 4 badges" /></a>
   <a href="https://github.com/urstrulyrammukesh/?tab=repositories"><img src="https://img.shields.io/badge/All%20repos-list-111827?style=flat-square&logo=github&logoColor=white" alt="All repos list" /></a>
 </p>
 
@@ -142,7 +143,21 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
 
 <p align="center"><a href="https://labs.hackthebox.com/achievement/sherlock/2666941/631"><img src="https://labs.hackthebox.com/achievement/sherlock/preview/2666941/631.png" width="420" alt="Solved Brutus Sherlock on Hack The Box" /></a><br><sub>Hack The Box: solved the <b>Brutus</b> Sherlock (SSH brute-force investigation), player #43250 to solve it</sub></p>
 
-<p align="center">Also completed the <b>2026 Spring Sprint</b> quest (9/9) · <a href="https://github.com/urstrulyrammukesh/Leetcode-">559 LeetCode solutions</a> · <a href="https://app.hackthebox.com/public/users/2666941">Hack The Box profile</a></p>
+<table align="center">
+  <tr>
+    <th colspan="4">TryHackMe badges</th>
+    <th>TryHackMe</th>
+  </tr>
+  <tr align="center">
+    <td><a href="https://tryhackme.com/p/urstrulyrammukesh"><img src="assets/thm-3million.png" width="80" alt="3 Million Legend badge" /></a><br><b>3 Million Legend</b><br><sub>Joined the 3M community</sub></td>
+    <td><a href="https://tryhackme.com/p/urstrulyrammukesh"><img src="assets/thm-introtodevsecops.png" width="80" alt="The Course Awakens badge" /></a><br><b>The Course Awakens</b><br><sub>First course started</sub></td>
+    <td><a href="https://tryhackme.com/p/urstrulyrammukesh"><img src="assets/thm-webbed.png" width="80" alt="Webbed badge" /></a><br><b>Webbed</b><br><sub>Web Fundamentals</sub></td>
+    <td><a href="https://tryhackme.com/p/urstrulyrammukesh"><img src="assets/thm-aoc5sidequest1.png" width="80" alt="The Return of the Yeti badge" /></a><br><b>The Return of the Yeti</b><br><sub>Advent of Cyber side quest</sub></td>
+    <td><a href="https://tryhackme.com/p/urstrulyrammukesh"><img src="https://img.shields.io/badge/THM-Level%204-C11111?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe level 4" /></a><br><b>Top 25%</b><br><sub>18 rooms · 1,300 points</sub></td>
+  </tr>
+</table>
+
+<p align="center">Also completed the <b>2026 Spring Sprint</b> quest (9/9) · <a href="https://github.com/urstrulyrammukesh/Leetcode-">559 LeetCode solutions</a> · <a href="https://app.hackthebox.com/public/users/2666941">Hack The Box profile</a> · <a href="https://tryhackme.com/p/urstrulyrammukesh">TryHackMe profile</a></p>
 
 ## 📊 GitHub stats
 
@@ -162,6 +177,7 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
   <a href="https://github.com/urstrulyrammukesh"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="https://app.hackthebox.com/public/users/2666941"><img src="https://img.shields.io/badge/Hack%20The%20Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box" /></a>
+  <a href="https://tryhackme.com/p/urstrulyrammukesh"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" /></a>
   <a href="https://www.instagram.com/urstrulyrammukesh"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://www.youtube.com/@urstrulyrammukeshz"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="https://x.com/UrstrulyrammukZ"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
