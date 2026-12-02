@@ -14,7 +14,7 @@
   <a href="https://github.com/urstrulyrammukesh/learning-from-the-greats"><img src="https://img.shields.io/badge/learning--from--the--greats-repo-334155?style=flat-square&logo=github&logoColor=white" alt="learning-from-the-greats repo" /></a>
   <a href="https://github.com/urstrulyrammukesh/Leetcode-"><img src="https://img.shields.io/badge/LeetCode-559%20solutions-f89f1b?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode 559 solutions" /></a>
   <a href="https://www.roblox.com/games/92687375362911/Pet-rescue-obby"><img src="https://img.shields.io/badge/Pet%20Rescue%20Obby-play-e11d48?style=flat-square&logo=roblox&logoColor=white" alt="Pet Rescue Obby play" /></a>
-  <a href="https://app.hackthebox.com/public/users/2666941"><img src="https://img.shields.io/badge/Hack%20The%20Box-Lvl%2016%20Apprentice-9FEF00?style=flat-square&logo=hackthebox&logoColor=black" alt="Hack The Box level 16 Apprentice" /></a>
+  <a href="https://app.hackthebox.com/public/users/2666941"><img src="https://img.shields.io/badge/Hack%20The%20Box-Lvl%2017%20Apprentice-9FEF00?style=flat-square&logo=hackthebox&logoColor=black" alt="Hack The Box level 17 Apprentice" /></a>
   <a href="https://github.com/urstrulyrammukesh/?tab=repositories"><img src="https://img.shields.io/badge/All%20repos-list-111827?style=flat-square&logo=github&logoColor=white" alt="All repos list" /></a>
 </p>
 
@@ -128,7 +128,7 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
     <td><a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="assets/leetcode-quest-data.png" width="88" alt="Data Navigator badge" /></a><br><b>Data Navigator</b><br><sub>Database Quest 5/5</sub></td>
     <td><a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="assets/leetcode-quest-architecture.png" width="88" alt="Architecture Builder badge" /></a><br><b>Architecture Builder</b><br><sub>System Design Quest 5/5</sub></td>
     <td><a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="assets/leetcode-quest-math.png" width="88" alt="Mathematical Insight badge" /></a><br><b>Mathematical Insight</b><br><sub>Maths Quest 7/7</sub></td>
-    <td><a href="https://app.hackthebox.com/public/users/2666941"><img src="https://img.shields.io/badge/HTB-Lvl%2016-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" alt="Hack The Box level 16" /></a><br><b>Apprentice</b><br><sub>HTB rank · badges coming soon</sub></td>
+    <td><a href="https://app.hackthebox.com/public/users/2666941"><img src="https://img.shields.io/badge/HTB-Lvl%2017-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" alt="Hack The Box level 17" /></a><br><b>Apprentice</b><br><sub>HTB rank · 1 Sherlock solved (Brutus)</sub></td>
   </tr>
 </table>
 
