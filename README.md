@@ -4,6 +4,18 @@
 <h3 align="center">Founder @ Clinora · CSE student at NIT Srinagar · Aspiring Cybersecurity Engineer 🔐 · Python · DSA · Web Development</h3>
 <p align="center">🌐 <a href="https://urstrulyrammukesh.github.io"><b>urstrulyrammukesh.github.io</b></a></p>
 
+<p align="center"><b>⚡ Quick links</b><br>
+  <a href="https://urstrulyrammukesh.github.io/depshield/"><img src="https://img.shields.io/badge/DepShield-live-22c55e?style=flat-square&logo=github&logoColor=white" alt="DepShield live" /></a>
+  <a href="https://urstrulyrammukesh.github.io/eureka3d/"><img src="https://img.shields.io/badge/Eureka3D-live-8b5cf6?style=flat-square&logo=threedotjs&logoColor=white" alt="Eureka3D live" /></a>
+  <a href="https://clinora-cwxu.onrender.com"><img src="https://img.shields.io/badge/Clinora-live-0ea5e9?style=flat-square&logo=render&logoColor=white" alt="Clinora live" /></a>
+  <a href="https://github.com/urstrulyrammukesh/log-analyzer"><img src="https://img.shields.io/badge/log--analyzer-repo-334155?style=flat-square&logo=python&logoColor=white" alt="log-analyzer repo" /></a>
+  <a href="https://github.com/urstrulyrammukesh/cybersecurity-journey"><img src="https://img.shields.io/badge/cybersecurity--journey-repo-334155?style=flat-square&logo=hackthebox&logoColor=white" alt="cybersecurity-journey repo" /></a>
+  <a href="https://github.com/urstrulyrammukesh/learning-from-the-greats"><img src="https://img.shields.io/badge/learning--from--the--greats-repo-334155?style=flat-square&logo=github&logoColor=white" alt="learning-from-the-greats repo" /></a>
+  <a href="https://github.com/urstrulyrammukesh/Leetcode-"><img src="https://img.shields.io/badge/LeetCode-495%20solutions-f89f1b?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode 495 solutions" /></a>
+  <a href="https://www.roblox.com/games/92687375362911/Pet-rescue-obby"><img src="https://img.shields.io/badge/Pet%20Rescue%20Obby-play-e11d48?style=flat-square&logo=roblox&logoColor=white" alt="Pet Rescue Obby play" /></a>
+  <a href="https://github.com/urstrulyrammukesh/?tab=repositories"><img src="https://img.shields.io/badge/All%20repos-list-111827?style=flat-square&logo=github&logoColor=white" alt="All repos list" /></a>
+</p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/NIT%20Srinagar-CSE-blue?style=for-the-badge" alt="NIT Srinagar CSE" />
   <img src="https://img.shields.io/badge/Cybersecurity-Aspiring-black?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Aspiring Cybersecurity Engineer" />
@@ -11,6 +23,7 @@
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Typing%20speed-46%20WPM-0f766e?style=for-the-badge&logo=keybase&logoColor=white" alt="Typing speed 46 WPM" />
 </p>
 
 ---
@@ -23,6 +36,7 @@
 - 🌐 **[Clinora live demo](https://clinora-cwxu.onrender.com)** (free server: may take ~50 s to wake up)
 - 🛠️ **[How Clinora is built](https://github.com/urstrulyrammukesh/clinora-tech-stack)**: languages, lines of code, APIs, database, tools and timeline
 - 🧠 Practising **Data Structures & Algorithms** in Python, one problem at a time
+- ⌨️ Typing speed: **46 WPM**
 - 🌱 Learning web development, system design and open source
 - 🤝 Member of the **Training & Placement Cell**, NIT Srinagar
 - 📍 Srinagar, Jammu & Kashmir, India
@@ -52,7 +66,7 @@ flowchart LR
 | [**Clinora**](https://github.com/urstrulyrammukesh/clinora) · *Founder* | Health platform: book real doctors with online payment, video visits & printable prescriptions, reminders by push/SMS/WhatsApp, encrypted health records, clinic queues & teams, WhatsApp assistant, smart map with travel times & live location, 139 languages · security audit (9 fixes), 2FA, 45 tests, CodeQL | HTML · JavaScript · Python · AI |
 | [**Pet Rescue Obby**](https://github.com/urstrulyrammukesh/pet-rescue-obby) · *[play on Roblox](https://www.roblox.com/games/92687375362911/Pet-rescue-obby)* | My first Roblox game: a 12-stage obby where rescued pets follow you and give powers; course built from code at runtime (snowballs, rising lava, low gravity, dark cave), coins and a pet-skin shop, daily rewards, Hard Mode, global leaderboards, DataStore saving | Luau · Roblox |
 | [**Eureka3D**](https://github.com/urstrulyrammukesh/eureka3d) · *[live demo](https://urstrulyrammukesh.github.io/eureka3d/)* | Snap a maths or physics question and see it solved with an interactive 3D model: solids, surfaces, curves, vectors, physics simulations and a moving universe; click any object for its name and numbers; 4K image export | JavaScript · three.js |
-| [**Kavach**](https://github.com/urstrulyrammukesh/kavach) · *[live](https://urstrulyrammukesh.github.io/kavach/)* | Free dependency vulnerability scanner: drop a requirements.txt, package.json, package-lock.json or go.mod and see every package with a known CVE, its severity and the exact version that fixes it | JavaScript · OSV.dev |
+| [**DepShield**](https://github.com/urstrulyrammukesh/depshield) · *[live](https://urstrulyrammukesh.github.io/depshield/)* | Free dependency vulnerability scanner: drop a requirements.txt, package.json, package-lock.json or go.mod and see every package with a known CVE, its severity and the exact version that fixes it | JavaScript · OSV.dev |
 | [**learning-from-the-greats**](https://github.com/urstrulyrammukesh/learning-from-the-greats) | Notes from studying 25 top GitHub creators, 10 original project ideas built from their lessons, and **tinychat**: a small, secure-by-default chat server with tests | Python · asyncio |
 | [**cybersecurity-journey**](https://github.com/urstrulyrammukesh/cybersecurity-journey) | My path into cybersecurity: networking, Linux and OWASP notes, lab log, CTF write-ups, a password strength checker and a security-headers grader | Python · Security |
 | [**log-analyzer**](https://github.com/urstrulyrammukesh/log-analyzer) | Blue-team tool: finds brute force, scanners, SQL injection, XSS and Log4Shell in web & SSH logs, mapped to MITRE ATT&CK | Python · Security |
