@@ -14,6 +14,7 @@
   <a href="https://github.com/urstrulyrammukesh/learning-from-the-greats"><img src="https://img.shields.io/badge/learning--from--the--greats-repo-334155?style=flat-square&logo=github&logoColor=white" alt="learning-from-the-greats repo" /></a>
   <a href="https://github.com/urstrulyrammukesh/Leetcode-"><img src="https://img.shields.io/badge/LeetCode-559%20solutions-f89f1b?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode 559 solutions" /></a>
   <a href="https://www.roblox.com/games/92687375362911/Pet-rescue-obby"><img src="https://img.shields.io/badge/Pet%20Rescue%20Obby-play-e11d48?style=flat-square&logo=roblox&logoColor=white" alt="Pet Rescue Obby play" /></a>
+  <a href="https://app.hackthebox.com/users/2666941"><img src="https://img.shields.io/badge/Hack%20The%20Box-Lvl%2016%20Apprentice-9FEF00?style=flat-square&logo=hackthebox&logoColor=black" alt="Hack The Box level 16 Apprentice" /></a>
   <a href="https://github.com/urstrulyrammukesh/?tab=repositories"><img src="https://img.shields.io/badge/All%20repos-list-111827?style=flat-square&logo=github&logoColor=white" alt="All repos list" /></a>
 </p>
 
@@ -132,6 +133,13 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
 | **Mathematical Insight** | Maths Quest (7/7) | Dec 2026 |
 
 <p align="center">Also completed the <b>2026 Spring Sprint</b> quest (9/9).</p>
+
+### 🟩 Hack The Box
+
+<p align="center"><a href="https://app.hackthebox.com/users/2666941"><img src="https://img.shields.io/badge/Hack%20The%20Box-urstrulyrammukesh-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box profile" /></a>
+<img src="https://img.shields.io/badge/Level-16-9FEF00?style=for-the-badge" alt="Level 16" />
+<img src="https://img.shields.io/badge/Rank-Apprentice-9FEF00?style=for-the-badge" alt="Rank Apprentice" /></p>
+<p align="center">Just starting on HTB machines. Badges will appear here as I earn them.</p>
 
 ## 📊 GitHub stats
 
