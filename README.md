@@ -68,6 +68,17 @@ flowchart LR
     Q & C --> RX[💊 Prescription] --> R[⏰ Reminders · 📁 records]
 ```
 
+## 🛡️ ETHAN at a glance
+
+<p align="center"><a href="https://github.com/urstrulyrammukesh/ethan"><img src="https://raw.githubusercontent.com/urstrulyrammukesh/ethan/main/docs/images/ethan-hero.jpg" alt="ETHAN · Urban Security Grid" width="90%"></a></p>
+
+<p align="center"><b>Security command centre for government and city teams</b>: threat radar, incidents, camera oversight and a digital forensics engine, behind Argon2id sign-in, 5 roles and a hash-chained audit log.</p>
+
+<p align="center">
+  <a href="https://github.com/urstrulyrammukesh/ethan"><img src="https://raw.githubusercontent.com/urstrulyrammukesh/ethan/main/docs/images/ethan-forensics.jpg" width="58%" alt="ETHAN digital forensics: evidence integrity"></a>
+  <img src="https://raw.githubusercontent.com/urstrulyrammukesh/ethan/main/docs/screenshots/01-login.jpg" width="26%" alt="ETHAN sign-in page">
+</p>
+
 ## 🚀 Featured projects
 
 | Project | Description | Stack |
