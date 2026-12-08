@@ -7,6 +7,7 @@
 <p align="center"><b>⚡ Quick links</b><br>
   <a href="https://urstrulyrammukesh.github.io/depshield/"><img src="https://img.shields.io/badge/DepShield-live-22c55e?style=flat-square&logo=github&logoColor=white" alt="DepShield live" /></a>
   <a href="https://urstrulyrammukesh.github.io/eureka3d/"><img src="https://img.shields.io/badge/Eureka3D-live-8b5cf6?style=flat-square&logo=threedotjs&logoColor=white" alt="Eureka3D live" /></a>
+  <a href="https://urstrulyrammukesh.github.io/metrodocs/"><img src="https://img.shields.io/badge/MetroDocs-live-5b4ee8?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="MetroDocs live" /></a>
   <a href="https://clinora-cwxu.onrender.com"><img src="https://img.shields.io/badge/Clinora-live-0ea5e9?style=flat-square&logo=render&logoColor=white" alt="Clinora live" /></a>
   <a href="https://github.com/urstrulyrammukesh/tinygit"><img src="https://img.shields.io/badge/tinygit-repo-334155?style=flat-square&logo=git&logoColor=white" alt="tinygit repo" /></a>
   <a href="https://github.com/urstrulyrammukesh/log-analyzer"><img src="https://img.shields.io/badge/log--analyzer-repo-334155?style=flat-square&logo=python&logoColor=white" alt="log-analyzer repo" /></a>
@@ -79,6 +80,22 @@ flowchart LR
   <img src="https://raw.githubusercontent.com/urstrulyrammukesh/ethan/main/docs/screenshots/01-login.jpg" width="26%" alt="ETHAN sign-in page">
 </p>
 
+## 🚇 MetroDocs at a glance
+
+<p align="center"><a href="https://github.com/urstrulyrammukesh/metrodocs"><img src="https://raw.githubusercontent.com/urstrulyrammukesh/metrodocs/main/docs/screens/banner.jpg" alt="MetroDocs: every PDF and image tool, right in your browser" width="90%"></a></p>
+
+<p align="center"><b>31 free PDF and image tools that run in your browser</b>: merge, split, organize, compress, page numbers, passport photos, signatures and KB-size resizing. No sign-up, no uploads. <a href="https://urstrulyrammukesh.github.io/metrodocs/">Try it live</a></p>
+
+<p align="center">
+  <a href="https://urstrulyrammukesh.github.io/metrodocs/"><img src="https://raw.githubusercontent.com/urstrulyrammukesh/metrodocs/main/docs/screens/1-home.jpg" width="58%" alt="MetroDocs home page"></a>
+  <img src="https://raw.githubusercontent.com/urstrulyrammukesh/metrodocs/main/docs/screens/5-mobile.jpg" width="22%" alt="MetroDocs on a phone">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/urstrulyrammukesh/metrodocs/main/docs/screens/2-organize.jpg" width="40%" alt="MetroDocs Organize PDF tool">
+  <img src="https://raw.githubusercontent.com/urstrulyrammukesh/metrodocs/main/docs/screens/3-passport.jpg" width="40%" alt="MetroDocs passport photo maker">
+</p>
+
 ## 🚀 Featured projects
 
 | Project | Description | Stack |
@@ -86,6 +103,7 @@ flowchart LR
 | [**Clinora**](https://github.com/urstrulyrammukesh/clinora) · *Founder* | Health platform: book real doctors with online payment, video visits & printable prescriptions, reminders by push/SMS/WhatsApp, encrypted health records, clinic queues & teams, WhatsApp assistant, smart map with travel times & live location, 139 languages · security audit (9 fixes), 2FA, 45 tests, CodeQL | HTML · JavaScript · Python · AI |
 | [**ETHAN · Urban Security Grid**](https://github.com/urstrulyrammukesh/ethan) · *security platform* | Security command centre for government and city teams: CISA/NVD threat radar, asset register, incidents, camera oversight and a digital forensics engine (SHA-256 evidence, read-only storage, chain of custody); Argon2id sign-in, 5 roles, hash-chained audit log, 108 tests · authorized use only | Python · FastAPI · React |
 | [**Pet Rescue Obby**](https://github.com/urstrulyrammukesh/pet-rescue-obby) · *[play on Roblox](https://www.roblox.com/games/92687375362911/Pet-rescue-obby)* | My first Roblox game: a 12-stage obby where rescued pets follow you and give powers; course built from code at runtime (snowballs, rising lava, low gravity, dark cave), coins and a pet-skin shop, daily rewards, Hard Mode, global leaderboards, DataStore saving | Luau · Roblox |
+| [**MetroDocs**](https://github.com/urstrulyrammukesh/metrodocs) · *[live](https://urstrulyrammukesh.github.io/metrodocs/)* | 31 free PDF and image tools in the browser: merge, split, organize, compress, page numbers, protect and unlock with your own password, passport photos, signatures and exact KB-size resizing; files never leave the device | React · pdf-lib · PDF.js |
 | [**Eureka3D**](https://github.com/urstrulyrammukesh/eureka3d) · *[live demo](https://urstrulyrammukesh.github.io/eureka3d/)* | Snap a maths or physics question and see it solved with an interactive 3D model: solids, surfaces, curves, vectors, physics simulations and a moving universe; click any object for its name and numbers; 4K image export | JavaScript · three.js |
 | [**DepShield**](https://github.com/urstrulyrammukesh/depshield) · *[live](https://urstrulyrammukesh.github.io/depshield/)* | Free dependency vulnerability scanner: drop a requirements.txt, package.json, package-lock.json or go.mod and see every package with a known CVE, its severity and the exact version that fixes it | JavaScript · OSV.dev |
 | [**tinygit**](https://github.com/urstrulyrammukesh/tinygit) | My own Git written from scratch in Python: real blobs, trees, commits and branches that the real `git` can read; tested against git on every push | Python · Git internals |
