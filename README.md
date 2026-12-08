@@ -163,7 +163,7 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
 <p align="center">
   <a href="https://tryhackme.com/p/urstrulyrammukesh"><img src="https://img.shields.io/badge/TryHackMe-Level%204-C11111?style=flat-square&logo=tryhackme&logoColor=white" alt="TryHackMe level 4" /></a>
   <a href="https://app.hackthebox.com/public/users/2666941"><img src="https://img.shields.io/badge/Hack%20The%20Box-Level%2017-111927?style=flat-square&logo=hackthebox&logoColor=white" alt="Hack The Box level 17" /></a>
-  <a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="https://img.shields.io/badge/LeetCode-429%20solved-F89F1B?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode 429 solved" /></a>
+  <a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="https://img.shields.io/badge/LeetCode-576%20solutions-F89F1B?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode 576 solutions" /></a>
   <a href="https://www.codechef.com/users/suave_dear_45"><img src="https://img.shields.io/badge/CodeChef-profile-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef" /></a>
   <a href="https://letsdefend.io"><img src="https://img.shields.io/badge/LetsDefend-SOC%20training-2B6CB0?style=flat-square&logo=hackthebox&logoColor=white" alt="LetsDefend" /></a>
   <a href="https://github.com/urstrulyrammukesh/cyberdefenders-writeups"><img src="https://img.shields.io/badge/CyberDefenders-15%20solved-0F766E?style=flat-square&logo=shield&logoColor=white" alt="CyberDefenders" /></a>
