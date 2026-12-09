@@ -9,6 +9,7 @@
   <a href="https://urstrulyrammukesh.github.io/eureka3d/"><img src="https://img.shields.io/badge/Eureka3D-live-8b5cf6?style=flat-square&logo=threedotjs&logoColor=white" alt="Eureka3D live" /></a>
   <a href="https://urstrulyrammukesh.github.io/mausam/"><img src="https://img.shields.io/badge/Mausam-live-0ea5e9?style=flat-square&logo=icloud&logoColor=white" alt="Mausam live" /></a>
   <a href="https://urstrulyrammukesh.github.io/metrodocs/"><img src="https://img.shields.io/badge/MetroDocs-live-5b4ee8?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="MetroDocs live" /></a>
+  <a href="https://xeno-olive.vercel.app"><img src="https://img.shields.io/badge/XENO-live%20(beta)-9b5cff?style=flat-square&logo=vercel&logoColor=white" alt="XENO live beta" /></a>
   <a href="https://clinora-cwxu.onrender.com"><img src="https://img.shields.io/badge/Clinora-live-0ea5e9?style=flat-square&logo=render&logoColor=white" alt="Clinora live" /></a>
   <a href="https://github.com/urstrulyrammukesh/tinygit"><img src="https://img.shields.io/badge/tinygit-repo-334155?style=flat-square&logo=git&logoColor=white" alt="tinygit repo" /></a>
   <a href="https://github.com/urstrulyrammukesh/log-analyzer"><img src="https://img.shields.io/badge/log--analyzer-repo-334155?style=flat-square&logo=python&logoColor=white" alt="log-analyzer repo" /></a>
@@ -103,6 +104,13 @@ flowchart LR
 
 <p align="center"><b>Live weather for any place on Earth with a 3D sky that copies the real weather</b>: 48-hour and 10-day forecast, India and US air quality, UV, wind, sunrise, Moon phase and the local time zone. Works offline with the last forecast. <a href="https://urstrulyrammukesh.github.io/mausam/">Try it live</a></p>
 
+## 💬 XENO at a glance
+
+<p align="center"><a href="https://xeno-olive.vercel.app"><img src="assets/xeno-banner.jpg" alt="XENO: private messaging, designed around your control" width="90%"></a></p>
+
+<p align="center"><b>A privacy-first messenger</b>: chats, groups with roles, 24-hour stories, themes, invite links, an encrypted offline outbox and SHIELD, a security centre that tells the truth. End-to-end encryption with MLS (Rust → WebAssembly) is in beta for 1:1 chats.<br>
+<a href="https://xeno-olive.vercel.app"><b>🚀 Open XENO and make an account</b></a> · <a href="https://urstrulyrammukesh.github.io/xeno.html">Tour</a> · <a href="https://github.com/urstrulyrammukesh/xeno/blob/main/docs/XENO-Book.pdf">📘 Read the book</a> · <a href="https://github.com/urstrulyrammukesh/xeno">Code</a></p>
+
 ## 🚀 Featured projects
 
 | Project | Description | Stack |
@@ -112,6 +120,7 @@ flowchart LR
 | [**Pet Rescue Obby**](https://github.com/urstrulyrammukesh/pet-rescue-obby) · *[play on Roblox](https://www.roblox.com/games/92687375362911/Pet-rescue-obby)* | My first Roblox game: a 12-stage obby where rescued pets follow you and give powers; course built from code at runtime (snowballs, rising lava, low gravity, dark cave), coins and a pet-skin shop, daily rewards, Hard Mode, global leaderboards, DataStore saving | Luau · Roblox |
 | [**MetroDocs**](https://github.com/urstrulyrammukesh/metrodocs) · *[live](https://urstrulyrammukesh.github.io/metrodocs/)* | 31 free PDF and image tools in the browser: merge, split, organize, compress, page numbers, protect and unlock with your own password, passport photos, signatures and exact KB-size resizing; files never leave the device | React · pdf-lib · PDF.js |
 | [**Eureka3D**](https://github.com/urstrulyrammukesh/eureka3d) · *[live demo](https://urstrulyrammukesh.github.io/eureka3d/)* | Snap a maths or physics question and see it solved with an interactive 3D model: solids, surfaces, curves, vectors and physics simulations. Plus a space explorer: fly to planets, 11 galaxies and Voyager, walk on the Moon and Mars, replay Chandrayaan-3, design and launch a rocket, see tonight's sky from your city, ride a light beam, and meet 80 space scientists A to Z; 4K image export | JavaScript · three.js |
+| [**XENO**](https://github.com/urstrulyrammukesh/xeno) · *[live (beta)](https://xeno-olive.vercel.app)* | Privacy-first messaging app: chats, groups with roles, 24-hour stories, offline outbox sealed with AES-GCM, invite links, SHIELD security centre; MLS end-to-end encryption (OpenMLS in Rust → WebAssembly) in beta for 1:1 chats; 98 app tests + 17 Rust protocol tests; [book (PDF)](https://github.com/urstrulyrammukesh/xeno/blob/main/docs/XENO-Book.pdf) | TypeScript · Next.js · Supabase · Rust |
 | [**Mausam**](https://github.com/urstrulyrammukesh/mausam) · *[live demo](https://urstrulyrammukesh.github.io/mausam/)* | Live weather for any place on Earth with a 3D sky that copies the real weather (Sun position, clouds, rain, snow, fog, lightning, wind); 48-hour and 10-day forecast, air quality, UV, sunrise and Moon phase; works offline with the last forecast | JavaScript · three.js · Open-Meteo |
 | [**DepShield**](https://github.com/urstrulyrammukesh/depshield) · *[live](https://urstrulyrammukesh.github.io/depshield/)* | Free dependency vulnerability scanner: drop a requirements.txt, package.json, package-lock.json or go.mod and see every package with a known CVE, its severity and the exact version that fixes it | JavaScript · OSV.dev |
 | [**tinygit**](https://github.com/urstrulyrammukesh/tinygit) | My own Git written from scratch in Python: real blobs, trees, commits and branches that the real `git` can read; tested against git on every push | Python · Git internals |
