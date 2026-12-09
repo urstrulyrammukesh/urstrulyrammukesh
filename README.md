@@ -2,28 +2,27 @@
 
 <h1 align="center">Hi, I'm Ram 👋</h1>
 <h3 align="center">Founder @ Clinora · CSE student · Aspiring Cybersecurity Engineer 🔐 · Python · DSA · Web Development</h3>
-<p align="center">🌐 <a href="https://urstrulyrammukesh.github.io"><b>urstrulyrammukesh.github.io</b></a></p>
+<p align="center">🌐 <a href="https://urstrulyrammukesh.vercel.app"><b>urstrulyrammukesh.vercel.app</b></a></p>
 
 <p align="center"><b>⚡ Quick links</b><br>
-  <a href="https://urstrulyrammukesh.github.io/depshield/"><img src="https://img.shields.io/badge/DepShield-live-22c55e?style=flat-square&logo=github&logoColor=white" alt="DepShield live" /></a>
-  <a href="https://urstrulyrammukesh.github.io/eureka3d/"><img src="https://img.shields.io/badge/Eureka3D-live-8b5cf6?style=flat-square&logo=threedotjs&logoColor=white" alt="Eureka3D live" /></a>
-  <a href="https://urstrulyrammukesh.github.io/mausam/"><img src="https://img.shields.io/badge/Mausam-live-0ea5e9?style=flat-square&logo=icloud&logoColor=white" alt="Mausam live" /></a>
-  <a href="https://urstrulyrammukesh.github.io/metrodocs/"><img src="https://img.shields.io/badge/MetroDocs-live-5b4ee8?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="MetroDocs live" /></a>
-  <a href="https://xeno-olive.vercel.app"><img src="https://img.shields.io/badge/XENO-live%20(beta)-9b5cff?style=flat-square&logo=vercel&logoColor=white" alt="XENO live beta" /></a>
+  <a href="https://ram-depshield.vercel.app/"><img src="https://img.shields.io/badge/DepShield-live-22c55e?style=flat-square&logo=github&logoColor=white" alt="DepShield live" /></a>
+  <a href="https://ram-eureka3d.vercel.app/"><img src="https://img.shields.io/badge/Eureka3D-live-8b5cf6?style=flat-square&logo=threedotjs&logoColor=white" alt="Eureka3D live" /></a>
+  <a href="https://ram-mausam.vercel.app/"><img src="https://img.shields.io/badge/Mausam-live-0ea5e9?style=flat-square&logo=icloud&logoColor=white" alt="Mausam live" /></a>
+  <a href="https://urstrulyrammukesh.vercel.app/metrodocs/"><img src="https://img.shields.io/badge/MetroDocs-live-5b4ee8?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="MetroDocs live" /></a>
+  <a href="https://xeno-olive.vercel.app"><img src="https://img.shields.io/badge/XENO-live%20%C2%B7%20open%20to%20all-9b5cff?style=flat-square&logo=vercel&logoColor=white" alt="XENO live, open to all" /></a>
   <a href="https://clinora-cwxu.onrender.com"><img src="https://img.shields.io/badge/Clinora-live-0ea5e9?style=flat-square&logo=render&logoColor=white" alt="Clinora live" /></a>
-  <a href="https://github.com/urstrulyrammukesh/tinygit"><img src="https://img.shields.io/badge/tinygit-repo-334155?style=flat-square&logo=git&logoColor=white" alt="tinygit repo" /></a>
-  <a href="https://github.com/urstrulyrammukesh/log-analyzer"><img src="https://img.shields.io/badge/log--analyzer-repo-334155?style=flat-square&logo=python&logoColor=white" alt="log-analyzer repo" /></a>
-  <a href="https://github.com/urstrulyrammukesh/cybersecurity-journey"><img src="https://img.shields.io/badge/cybersecurity--journey-repo-334155?style=flat-square&logo=hackthebox&logoColor=white" alt="cybersecurity-journey repo" /></a>
-  <a href="https://github.com/urstrulyrammukesh/ai-dev-toolbox"><img src="https://img.shields.io/badge/ai--dev--toolbox-repo-334155?style=flat-square&logo=github&logoColor=white" alt="ai-dev-toolbox repo" /></a>
-  <a href="https://github.com/urstrulyrammukesh/declassified-intel-archive"><img src="https://img.shields.io/badge/declassified--intel--archive-repo-334155?style=flat-square&logo=github&logoColor=white" alt="declassified-intel-archive repo" /></a>
-  <a href="https://github.com/urstrulyrammukesh/cyberdefenders-writeups"><img src="https://img.shields.io/badge/cyberdefenders--writeups-repo-0F766E?style=flat-square&logo=github&logoColor=white" alt="cyberdefenders-writeups repo" /></a>
-  <a href="https://github.com/urstrulyrammukesh/learning-from-the-greats"><img src="https://img.shields.io/badge/learning--from--the--greats-repo-334155?style=flat-square&logo=github&logoColor=white" alt="learning-from-the-greats repo" /></a>
-  <a href="https://github.com/urstrulyrammukesh/Leetcode-"><img src="https://img.shields.io/badge/LeetCode-576%20solutions-f89f1b?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode 576 solutions" /></a>
-  <a href="https://github.com/urstrulyrammukesh/ethan"><img src="https://img.shields.io/badge/ETHAN-security%20platform-14213d?style=flat-square&logo=fastapi&logoColor=white" alt="ETHAN security platform" /></a>
+  <a href="https://urstrulyrammukesh.vercel.app/#projects"><img src="https://img.shields.io/badge/tinygit-project-334155?style=flat-square&logo=git&logoColor=white" alt="tinygit" /></a>
+  <a href="https://urstrulyrammukesh.vercel.app/#projects"><img src="https://img.shields.io/badge/log--analyzer-project-334155?style=flat-square&logo=python&logoColor=white" alt="log-analyzer" /></a>
+  <a href="https://urstrulyrammukesh.vercel.app/#projects"><img src="https://img.shields.io/badge/cybersecurity--journey-project-334155?style=flat-square&logo=hackthebox&logoColor=white" alt="cybersecurity-journey" /></a>
+  <a href="https://urstrulyrammukesh.vercel.app/#projects"><img src="https://img.shields.io/badge/ai--dev--toolbox-project-334155?style=flat-square&logo=github&logoColor=white" alt="ai-dev-toolbox" /></a>
+  <a href="https://urstrulyrammukesh.vercel.app/#projects"><img src="https://img.shields.io/badge/declassified--intel--archive-project-334155?style=flat-square&logo=github&logoColor=white" alt="declassified-intel-archive" /></a>
+  <a href="https://urstrulyrammukesh.vercel.app/#projects"><img src="https://img.shields.io/badge/cyberdefenders--writeups-project-0F766E?style=flat-square&logo=github&logoColor=white" alt="cyberdefenders-writeups" /></a>
+  <a href="https://urstrulyrammukesh.vercel.app/#projects"><img src="https://img.shields.io/badge/learning--from--the--greats-project-334155?style=flat-square&logo=github&logoColor=white" alt="learning-from-the-greats" /></a>
+  <a href="https://urstrulyrammukesh.vercel.app/#projects"><img src="https://img.shields.io/badge/LeetCode-576%20solutions-f89f1b?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode 576 solutions" /></a>
+  <a href="https://urstrulyrammukesh.vercel.app/#projects"><img src="https://img.shields.io/badge/ETHAN-security%20platform-14213d?style=flat-square&logo=fastapi&logoColor=white" alt="ETHAN security platform" /></a>
   <a href="https://www.roblox.com/games/92687375362911/Pet-rescue-obby"><img src="https://img.shields.io/badge/Pet%20Rescue%20Obby-play-e11d48?style=flat-square&logo=roblox&logoColor=white" alt="Pet Rescue Obby play" /></a>
   <a href="https://app.hackthebox.com/public/users/2666941"><img src="https://img.shields.io/badge/Hack%20The%20Box-Lvl%2017%20Apprentice-9FEF00?style=flat-square&logo=hackthebox&logoColor=black" alt="Hack The Box level 17 Apprentice" /></a>
   <a href="https://tryhackme.com/p/urstrulyrammukesh"><img src="https://img.shields.io/badge/TryHackMe-Lvl%204%20%C2%B7%204%20badges-C11111?style=flat-square&logo=tryhackme&logoColor=white" alt="TryHackMe level 4, 4 badges" /></a>
-  <a href="https://github.com/urstrulyrammukesh/?tab=repositories"><img src="https://img.shields.io/badge/All%20repos-list-111827?style=flat-square&logo=github&logoColor=white" alt="All repos list" /></a>
 </p>
 
 <p align="center">
@@ -44,9 +43,9 @@
 
 - 🎓 B.Tech in **Computer Science & Engineering** at **National Institute of Technology (NIT) Srinagar**
 - 🔐 **Aspiring Cybersecurity Engineer**: learning networking, Linux, web application security (OWASP Top 10) and Capture The Flag (CTF) challenges
-- 🏥 **Founder & Developer of [Clinora](https://github.com/urstrulyrammukesh/clinora)**, a health platform to book real doctors, video visits, prescriptions, reminders, encrypted health records and a smart map with live location sharing · 🔍 [security-audited](https://github.com/urstrulyrammukesh/clinora/blob/main/docs/security-audit.md) with two-factor login · 📄 [Read the Clinora paper (PDF)](https://github.com/urstrulyrammukesh/clinora/blob/main/docs/Clinora-Company-Overview.pdf)
+- 🏥 **Founder & Developer of [Clinora](https://clinora-cwxu.onrender.com)**, a health platform to book real doctors, video visits, prescriptions, reminders, encrypted health records and a smart map with live location sharing · 🔍 [security-audited](https://clinora-cwxu.onrender.com) with two-factor login · 📄 [Read the Clinora paper (PDF)](https://clinora-cwxu.onrender.com)
 - 🌐 **[Clinora live demo](https://clinora-cwxu.onrender.com)** (free server: may take ~50 s to wake up)
-- 🛠️ **[How Clinora is built](https://github.com/urstrulyrammukesh/clinora-tech-stack)**: languages, lines of code, APIs, database, tools and timeline
+- 🛠️ **[How Clinora is built](https://urstrulyrammukesh.vercel.app/clinora.html)**: languages, lines of code, APIs, database, tools and timeline
 - 🧠 Practising **Data Structures & Algorithms** in Python, one problem at a time
 - ⌨️ Typing speed: **46 WPM**
 - 🌱 Learning web development, system design and open source
@@ -55,11 +54,11 @@
 
 ## 🏥 Clinora at a glance
 
-<p align="center"><a href="https://github.com/urstrulyrammukesh/clinora"><img src="https://raw.githubusercontent.com/urstrulyrammukesh/clinora/main/assets/readme/banner.jpg" alt="Clinora" width="90%"></a></p>
+<p align="center"><a href="https://clinora-cwxu.onrender.com"><img src="assets/shots/clinora-banner.jpg" alt="Clinora" width="90%"></a></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/urstrulyrammukesh/clinora/main/assets/readme/screens/1-website.jpg" width="58%" alt="Clinora website">
-  <img src="https://raw.githubusercontent.com/urstrulyrammukesh/clinora/main/assets/readme/screens/4-app.jpg" width="22%" alt="Clinora phone app">
+  <img src="assets/shots/clinora-1-website.jpg" width="58%" alt="Clinora website">
+  <img src="assets/shots/clinora-4-app.jpg" width="22%" alt="Clinora phone app">
 </p>
 
 ```mermaid
@@ -73,64 +72,64 @@ flowchart LR
 
 ## 🛡️ ETHAN at a glance
 
-<p align="center"><a href="https://github.com/urstrulyrammukesh/ethan"><img src="https://raw.githubusercontent.com/urstrulyrammukesh/ethan/main/docs/images/ethan-hero.jpg" alt="ETHAN · Urban Security Grid" width="90%"></a></p>
+<p align="center"><a href="https://urstrulyrammukesh.vercel.app/#projects"><img src="assets/shots/ethan-ethan-hero.jpg" alt="ETHAN · Urban Security Grid" width="90%"></a></p>
 
 <p align="center"><b>Security command centre for government and city teams</b>: threat radar, incidents, camera oversight and a digital forensics engine, behind Argon2id sign-in, 5 roles and a hash-chained audit log.</p>
 
 <p align="center">
-  <a href="https://github.com/urstrulyrammukesh/ethan"><img src="https://raw.githubusercontent.com/urstrulyrammukesh/ethan/main/docs/images/ethan-forensics.jpg" width="58%" alt="ETHAN digital forensics: evidence integrity"></a>
-  <img src="https://raw.githubusercontent.com/urstrulyrammukesh/ethan/main/docs/screenshots/01-login.jpg" width="26%" alt="ETHAN sign-in page">
+  <a href="https://urstrulyrammukesh.vercel.app/#projects"><img src="assets/shots/ethan-ethan-forensics.jpg" width="58%" alt="ETHAN digital forensics: evidence integrity"></a>
+  <img src="assets/shots/ethan-01-login.jpg" width="26%" alt="ETHAN sign-in page">
 </p>
 
 ## 🚇 MetroDocs at a glance
 
-<p align="center"><a href="https://github.com/urstrulyrammukesh/metrodocs"><img src="assets/metrodocs-banner.jpg" alt="MetroDocs: every PDF and image tool, right in your browser" width="90%"></a></p>
+<p align="center"><a href="https://urstrulyrammukesh.vercel.app/metrodocs/"><img src="assets/metrodocs-banner.jpg" alt="MetroDocs: every PDF and image tool, right in your browser" width="90%"></a></p>
 
-<p align="center"><b>31 free PDF and image tools that run in your browser</b>: merge, split, organize, compress, page numbers, passport photos, signatures and KB-size resizing. No sign-up, no uploads. <a href="https://urstrulyrammukesh.github.io/metrodocs/">Try it live</a></p>
+<p align="center"><b>31 free PDF and image tools that run in your browser</b>: merge, split, organize, compress, page numbers, passport photos, signatures and KB-size resizing. No sign-up, no uploads. <a href="https://urstrulyrammukesh.vercel.app/metrodocs/">Try it live</a></p>
 
 <p align="center">
-  <a href="https://urstrulyrammukesh.github.io/metrodocs/"><img src="https://raw.githubusercontent.com/urstrulyrammukesh/metrodocs/main/docs/screens/1-home.jpg" width="58%" alt="MetroDocs home page"></a>
-  <img src="https://raw.githubusercontent.com/urstrulyrammukesh/metrodocs/main/docs/screens/5-mobile.jpg" width="22%" alt="MetroDocs on a phone">
+  <a href="https://urstrulyrammukesh.vercel.app/metrodocs/"><img src="assets/shots/metrodocs-1-home.jpg" width="58%" alt="MetroDocs home page"></a>
+  <img src="assets/shots/metrodocs-5-mobile.jpg" width="22%" alt="MetroDocs on a phone">
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/urstrulyrammukesh/metrodocs/main/docs/screens/2-organize.jpg" width="40%" alt="MetroDocs Organize PDF tool">
-  <img src="https://raw.githubusercontent.com/urstrulyrammukesh/metrodocs/main/docs/screens/3-passport.jpg" width="40%" alt="MetroDocs passport photo maker">
+  <img src="assets/shots/metrodocs-2-organize.jpg" width="40%" alt="MetroDocs Organize PDF tool">
+  <img src="assets/shots/metrodocs-3-passport.jpg" width="40%" alt="MetroDocs passport photo maker">
 </p>
 
 ## 🌦️ Mausam at a glance
 
-<p align="center"><a href="https://urstrulyrammukesh.github.io/mausam/"><img src="assets/mausam-banner.jpg" alt="Mausam: live weather in 3D for any city on Earth" width="90%"></a></p>
+<p align="center"><a href="https://ram-mausam.vercel.app/"><img src="assets/mausam-banner.jpg" alt="Mausam: live weather in 3D for any city on Earth" width="90%"></a></p>
 
-<p align="center"><b>Live weather for any place on Earth with a 3D sky that copies the real weather</b>: 48-hour and 10-day forecast, India and US air quality, UV, wind, sunrise, Moon phase and the local time zone. Works offline with the last forecast. <a href="https://urstrulyrammukesh.github.io/mausam/">Try it live</a></p>
+<p align="center"><b>Live weather for any place on Earth with a 3D sky that copies the real weather</b>: 48-hour and 10-day forecast, India and US air quality, UV, wind, sunrise, Moon phase and the local time zone. Works offline with the last forecast. <a href="https://ram-mausam.vercel.app/">Try it live</a></p>
 
 ## 💬 XENO at a glance
 
 <p align="center"><a href="https://xeno-olive.vercel.app"><img src="assets/xeno-banner.jpg" alt="XENO: private messaging, designed around your control" width="90%"></a></p>
 
 <p align="center"><b>A privacy-first messenger</b>: chats, groups with roles, 24-hour stories, themes, invite links, an encrypted offline outbox and SHIELD, a security centre that tells the truth. End-to-end encryption with MLS (Rust → WebAssembly) is in beta for 1:1 chats.<br>
-<a href="https://xeno-olive.vercel.app"><b>🚀 Open XENO and make an account</b></a> · <a href="https://urstrulyrammukesh.github.io/xeno.html">Tour</a> · <a href="https://urstrulyrammukesh.github.io/assets/XENO-Book.pdf">📘 Read the book</a></p>
+<a href="https://xeno-olive.vercel.app"><b>🚀 Open XENO and make an account</b></a> · <a href="https://urstrulyrammukesh.vercel.app/xeno.html">Tour</a> · <a href="https://urstrulyrammukesh.vercel.app/assets/XENO-Book.pdf">📘 Read the book</a></p>
 
 ## 🚀 Featured projects
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [**Clinora**](https://github.com/urstrulyrammukesh/clinora) · *Founder* | Health platform: book real doctors with online payment, video visits & printable prescriptions, reminders by push/SMS/WhatsApp, encrypted health records, clinic queues & teams, WhatsApp assistant, smart map with travel times & live location, 139 languages · security audit (9 fixes), 2FA, 45 tests, CodeQL | HTML · JavaScript · Python · AI |
-| [**ETHAN · Urban Security Grid**](https://github.com/urstrulyrammukesh/ethan) · *security platform* | Security command centre for government and city teams: CISA/NVD threat radar, asset register, incidents, camera oversight and a digital forensics engine (SHA-256 evidence, read-only storage, chain of custody); Argon2id sign-in, 5 roles, hash-chained audit log, 108 tests · authorized use only | Python · FastAPI · React |
-| [**Pet Rescue Obby**](https://github.com/urstrulyrammukesh/pet-rescue-obby) · *[play on Roblox](https://www.roblox.com/games/92687375362911/Pet-rescue-obby)* | My first Roblox game: a 12-stage obby where rescued pets follow you and give powers; course built from code at runtime (snowballs, rising lava, low gravity, dark cave), coins and a pet-skin shop, daily rewards, Hard Mode, global leaderboards, DataStore saving | Luau · Roblox |
-| [**MetroDocs**](https://github.com/urstrulyrammukesh/metrodocs) · *[live](https://urstrulyrammukesh.github.io/metrodocs/)* | 31 free PDF and image tools in the browser: merge, split, organize, compress, page numbers, protect and unlock with your own password, passport photos, signatures and exact KB-size resizing; files never leave the device | React · pdf-lib · PDF.js |
-| [**Eureka3D**](https://github.com/urstrulyrammukesh/eureka3d) · *[live demo](https://urstrulyrammukesh.github.io/eureka3d/)* | Snap a maths or physics question and see it solved with an interactive 3D model: solids, surfaces, curves, vectors and physics simulations. Plus a space explorer: fly to planets, 11 galaxies and Voyager, walk on the Moon and Mars, replay Chandrayaan-3, design and launch a rocket, see tonight's sky from your city, ride a light beam, and meet 80 space scientists A to Z; 4K image export | JavaScript · three.js |
-| [**XENO**](https://urstrulyrammukesh.github.io/xeno.html) · *[live (beta)](https://xeno-olive.vercel.app)* | Privacy-first messaging app: chats, groups with roles, 24-hour stories, offline outbox sealed with AES-GCM, invite links, SHIELD security centre; MLS end-to-end encryption (OpenMLS in Rust → WebAssembly) in beta for 1:1 chats; 98 app tests + 17 Rust protocol tests; [book (PDF)](https://urstrulyrammukesh.github.io/assets/XENO-Book.pdf) | TypeScript · Next.js · Supabase · Rust |
-| [**Mausam**](https://github.com/urstrulyrammukesh/mausam) · *[live demo](https://urstrulyrammukesh.github.io/mausam/)* | Live weather for any place on Earth with a 3D sky that copies the real weather (Sun position, clouds, rain, snow, fog, lightning, wind); 48-hour and 10-day forecast, air quality, UV, sunrise and Moon phase; works offline with the last forecast | JavaScript · three.js · Open-Meteo |
-| [**DepShield**](https://github.com/urstrulyrammukesh/depshield) · *[live](https://urstrulyrammukesh.github.io/depshield/)* | Free dependency vulnerability scanner: drop a requirements.txt, package.json, package-lock.json or go.mod and see every package with a known CVE, its severity and the exact version that fixes it | JavaScript · OSV.dev |
-| [**tinygit**](https://github.com/urstrulyrammukesh/tinygit) | My own Git written from scratch in Python: real blobs, trees, commits and branches that the real `git` can read; tested against git on every push | Python · Git internals |
-| [**ai-dev-toolbox**](https://github.com/urstrulyrammukesh/ai-dev-toolbox) | 11 open-source AI developer tools (LLMLingua, Repomix, MarkItDown, Browser Use, llama.cpp, REA and more) with what each does and how to start | AI · Tools |
-| [**declassified-intel-archive**](https://github.com/urstrulyrammukesh/declassified-intel-archive) | Officially declassified intelligence records (CIA, FBI, NSA, MI5, MI6, GCHQ): where each agency publishes them, an index of 2,709 JFK 2025 records, sample PDFs and a downloader | Python · CSV |
-| [**cyberdefenders-writeups**](https://github.com/urstrulyrammukesh/cyberdefenders-writeups) | Blue-team write-ups for CyberDefenders labs: Yellow RAT and Red Stealer (threat intel), 15 questions solved, each answer explained step by step with IOCs and MITRE ATT&CK | Threat Intel · VirusTotal |
-| [**learning-from-the-greats**](https://github.com/urstrulyrammukesh/learning-from-the-greats) | Notes from studying 25 top GitHub creators, 11 original project ideas built from their lessons, and **tinychat**: a small, secure-by-default chat server with tests | Python · asyncio |
-| [**cybersecurity-journey**](https://github.com/urstrulyrammukesh/cybersecurity-journey) | My path into cybersecurity: networking, Linux and OWASP notes, lab log, CTF write-ups, a password strength checker and a security-headers grader | Python · Security |
-| [**log-analyzer**](https://github.com/urstrulyrammukesh/log-analyzer) | Blue-team tool: finds brute force, scanners, SQL injection, XSS and Log4Shell in web & SSH logs, mapped to MITRE ATT&CK | Python · Security |
-| [**Leetcode-**](https://github.com/urstrulyrammukesh/Leetcode-) | 557 LeetCode and DSA solutions in Python across 14 topics plus 19 SQL solutions, each with its own tests (run by GitHub Actions) | Python · SQL |
+| [**Clinora**](https://clinora-cwxu.onrender.com) · *Founder* | Health platform: book real doctors with online payment, video visits & printable prescriptions, reminders by push/SMS/WhatsApp, encrypted health records, clinic queues & teams, WhatsApp assistant, smart map with travel times & live location, 139 languages · security audit (9 fixes), 2FA, 45 tests, CodeQL | HTML · JavaScript · Python · AI |
+| [**ETHAN · Urban Security Grid**](https://urstrulyrammukesh.vercel.app/#projects) · *security platform* | Security command centre for government and city teams: CISA/NVD threat radar, asset register, incidents, camera oversight and a digital forensics engine (SHA-256 evidence, read-only storage, chain of custody); Argon2id sign-in, 5 roles, hash-chained audit log, 108 tests · authorized use only | Python · FastAPI · React |
+| [**Pet Rescue Obby**](https://www.roblox.com/games/92687375362911/Pet-rescue-obby) · *[play on Roblox](https://www.roblox.com/games/92687375362911/Pet-rescue-obby)* | My first Roblox game: a 12-stage obby where rescued pets follow you and give powers; course built from code at runtime (snowballs, rising lava, low gravity, dark cave), coins and a pet-skin shop, daily rewards, Hard Mode, global leaderboards, DataStore saving | Luau · Roblox |
+| [**MetroDocs**](https://urstrulyrammukesh.vercel.app/metrodocs/) · *[live](https://urstrulyrammukesh.vercel.app/metrodocs/)* | 31 free PDF and image tools in the browser: merge, split, organize, compress, page numbers, protect and unlock with your own password, passport photos, signatures and exact KB-size resizing; files never leave the device | React · pdf-lib · PDF.js |
+| [**Eureka3D**](https://ram-eureka3d.vercel.app/) · *[live demo](https://ram-eureka3d.vercel.app/)* | Snap a maths or physics question and see it solved with an interactive 3D model: solids, surfaces, curves, vectors and physics simulations. Plus a space explorer: fly to planets, 11 galaxies and Voyager, walk on the Moon and Mars, replay Chandrayaan-3, design and launch a rocket, see tonight's sky from your city, ride a light beam, and meet 80 space scientists A to Z; 4K image export | JavaScript · three.js |
+| [**XENO**](https://urstrulyrammukesh.vercel.app/xeno.html) · *[live · open to all](https://xeno-olive.vercel.app/signup)* | Privacy-first messaging app: chats, groups with roles, 24-hour stories, offline outbox sealed with AES-GCM, invite links, SHIELD security centre; MLS end-to-end encryption (OpenMLS in Rust → WebAssembly) in beta for 1:1 chats; 98 app tests + 17 Rust protocol tests; [book (PDF)](https://urstrulyrammukesh.vercel.app/assets/XENO-Book.pdf) | TypeScript · Next.js · Supabase · Rust |
+| [**Mausam**](https://ram-mausam.vercel.app/) · *[live demo](https://ram-mausam.vercel.app/)* | Live weather for any place on Earth with a 3D sky that copies the real weather (Sun position, clouds, rain, snow, fog, lightning, wind); 48-hour and 10-day forecast, air quality, UV, sunrise and Moon phase; works offline with the last forecast | JavaScript · three.js · Open-Meteo |
+| [**DepShield**](https://ram-depshield.vercel.app/) · *[live](https://ram-depshield.vercel.app/)* | Free dependency vulnerability scanner: drop a requirements.txt, package.json, package-lock.json or go.mod and see every package with a known CVE, its severity and the exact version that fixes it | JavaScript · OSV.dev |
+| [**tinygit**](https://urstrulyrammukesh.vercel.app/#projects) | My own Git written from scratch in Python: real blobs, trees, commits and branches that the real `git` can read; tested against git on every push | Python · Git internals |
+| [**ai-dev-toolbox**](https://urstrulyrammukesh.vercel.app/#projects) | 11 open-source AI developer tools (LLMLingua, Repomix, MarkItDown, Browser Use, llama.cpp, REA and more) with what each does and how to start | AI · Tools |
+| [**declassified-intel-archive**](https://urstrulyrammukesh.vercel.app/#projects) | Officially declassified intelligence records (CIA, FBI, NSA, MI5, MI6, GCHQ): where each agency publishes them, an index of 2,709 JFK 2025 records, sample PDFs and a downloader | Python · CSV |
+| [**cyberdefenders-writeups**](https://urstrulyrammukesh.vercel.app/#projects) | Blue-team write-ups for CyberDefenders labs: Yellow RAT and Red Stealer (threat intel), 15 questions solved, each answer explained step by step with IOCs and MITRE ATT&CK | Threat Intel · VirusTotal |
+| [**learning-from-the-greats**](https://urstrulyrammukesh.vercel.app/#projects) | Notes from studying 25 top GitHub creators, 11 original project ideas built from their lessons, and **tinychat**: a small, secure-by-default chat server with tests | Python · asyncio |
+| [**cybersecurity-journey**](https://urstrulyrammukesh.vercel.app/#projects) | My path into cybersecurity: networking, Linux and OWASP notes, lab log, CTF write-ups, a password strength checker and a security-headers grader | Python · Security |
+| [**log-analyzer**](https://urstrulyrammukesh.vercel.app/#projects) | Blue-team tool: finds brute force, scanners, SQL injection, XSS and Log4Shell in web & SSH logs, mapped to MITRE ATT&CK | Python · Security |
+| [**Leetcode-**](https://urstrulyrammukesh.vercel.app/#projects) | 557 LeetCode and DSA solutions in Python across 14 topics plus 19 SQL solutions, each with its own tests (run by GitHub Actions) | Python · SQL |
 
 ## 🛠️ Skills
 
@@ -154,11 +153,11 @@ flowchart LR
 My full plan for **DSA from zero to advanced** and **cybersecurity / ethical hacking**: phases, must-solve LeetCode problems, tools, practice sites and certifications.
 
 - 📄 Read it here: **[ROADMAP.md](ROADMAP.md)**
-- ✅ Interactive version with progress tracking: **[urstrulyrammukesh.github.io/roadmap.html](https://urstrulyrammukesh.github.io/roadmap.html)**
+- ✅ Interactive version with progress tracking: **[urstrulyrammukesh.vercel.app/roadmap.html](https://urstrulyrammukesh.vercel.app/roadmap.html)**
 
 ## 🔐 Cybersecurity journey
 
-I'm working towards a career in cybersecurity, and I track everything in **[cybersecurity-journey](https://github.com/urstrulyrammukesh/cybersecurity-journey)**. What I'm learning now:
+I'm working towards a career in cybersecurity, and I track everything in **[cybersecurity-journey](https://urstrulyrammukesh.vercel.app/#projects)**. What I'm learning now:
 
 - **Networking:** TCP/IP, DNS, HTTP and how traffic moves across the internet
 - **Linux:** command line, permissions and shell scripting
@@ -167,7 +166,7 @@ I'm working towards a career in cybersecurity, and I track everything in **[cybe
 
 ## 🧩 LeetCode
 
-I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.com/u/urstrulyrammukesh96/)** in C++ and Python. My solutions with tests live in **[Leetcode-](https://github.com/urstrulyrammukesh/Leetcode-)**.
+I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.com/u/urstrulyrammukesh96/)** in C++ and Python. My solutions with tests live in **[Leetcode-](https://urstrulyrammukesh.vercel.app/#projects)**.
 
 <p align="center">
   <a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="https://leetcard.jacoblin.cool/urstrulyrammukesh96?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" /></a>
@@ -214,7 +213,7 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
   <a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="https://img.shields.io/badge/LeetCode-576%20solutions-F89F1B?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode 576 solutions" /></a>
   <a href="https://www.codechef.com/users/suave_dear_45"><img src="https://img.shields.io/badge/CodeChef-profile-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef" /></a>
   <a href="https://letsdefend.io"><img src="https://img.shields.io/badge/LetsDefend-SOC%20training-2B6CB0?style=flat-square&logo=hackthebox&logoColor=white" alt="LetsDefend" /></a>
-  <a href="https://github.com/urstrulyrammukesh/cyberdefenders-writeups"><img src="https://img.shields.io/badge/CyberDefenders-15%20solved-0F766E?style=flat-square&logo=shield&logoColor=white" alt="CyberDefenders" /></a>
+  <a href="https://urstrulyrammukesh.vercel.app/#projects"><img src="https://img.shields.io/badge/CyberDefenders-15%20solved-0F766E?style=flat-square&logo=shield&logoColor=white" alt="CyberDefenders" /></a>
   <a href="https://portswigger.net/web-security"><img src="https://img.shields.io/badge/PortSwigger-Web%20Security%20Academy-FF6633?style=flat-square&logo=burpsuite&logoColor=white" alt="PortSwigger Web Security Academy" /></a>
   <a href="https://ctftime.org"><img src="https://img.shields.io/badge/CTFtime-CTFs-DC2626?style=flat-square&logo=ctftime&logoColor=white" alt="CTFtime" /></a>
   <a href="https://www.netacad.com"><img src="https://img.shields.io/badge/Cisco-NetAcad-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco NetAcad" /></a>
@@ -225,7 +224,7 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
   <a href="https://unstop.com"><img src="https://img.shields.io/badge/Unstop-competitions%20%26%20hackathons-1C4980?style=flat-square&logoColor=white" alt="Unstop" /></a>
 </p>
 
-<p align="center">Also completed the <b>2026 Spring Sprint</b> quest (9/9) · <a href="https://github.com/urstrulyrammukesh/Leetcode-">576 LeetCode solutions</a> · <a href="https://app.hackthebox.com/public/users/2666941">Hack The Box profile</a> · <a href="https://tryhackme.com/p/urstrulyrammukesh">TryHackMe profile</a></p>
+<p align="center">Also completed the <b>2026 Spring Sprint</b> quest (9/9) · <a href="https://urstrulyrammukesh.vercel.app/#projects">576 LeetCode solutions</a> · <a href="https://app.hackthebox.com/public/users/2666941">Hack The Box profile</a> · <a href="https://tryhackme.com/p/urstrulyrammukesh">TryHackMe profile</a></p>
 
 ## 📊 GitHub stats
 
@@ -240,7 +239,7 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
 ## 🤝 Connect with me
 
 <p>
-  <a href="https://urstrulyrammukesh.github.io"><img src="https://img.shields.io/badge/Portfolio-9FEF00?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" /></a>
+  <a href="https://urstrulyrammukesh.vercel.app"><img src="https://img.shields.io/badge/Portfolio-9FEF00?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/ram-mukesh-yadav-033336412/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/urstrulyrammukesh"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
