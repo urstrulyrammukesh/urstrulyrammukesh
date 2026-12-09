@@ -7,6 +7,7 @@
 <p align="center"><b>⚡ Quick links</b><br>
   <a href="https://urstrulyrammukesh.github.io/depshield/"><img src="https://img.shields.io/badge/DepShield-live-22c55e?style=flat-square&logo=github&logoColor=white" alt="DepShield live" /></a>
   <a href="https://urstrulyrammukesh.github.io/eureka3d/"><img src="https://img.shields.io/badge/Eureka3D-live-8b5cf6?style=flat-square&logo=threedotjs&logoColor=white" alt="Eureka3D live" /></a>
+  <a href="https://urstrulyrammukesh.github.io/mausam/"><img src="https://img.shields.io/badge/Mausam-live-0ea5e9?style=flat-square&logo=icloud&logoColor=white" alt="Mausam live" /></a>
   <a href="https://urstrulyrammukesh.github.io/metrodocs/"><img src="https://img.shields.io/badge/MetroDocs-live-5b4ee8?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="MetroDocs live" /></a>
   <a href="https://clinora-cwxu.onrender.com"><img src="https://img.shields.io/badge/Clinora-live-0ea5e9?style=flat-square&logo=render&logoColor=white" alt="Clinora live" /></a>
   <a href="https://github.com/urstrulyrammukesh/tinygit"><img src="https://img.shields.io/badge/tinygit-repo-334155?style=flat-square&logo=git&logoColor=white" alt="tinygit repo" /></a>
@@ -82,7 +83,7 @@ flowchart LR
 
 ## 🚇 MetroDocs at a glance
 
-<p align="center"><a href="https://github.com/urstrulyrammukesh/metrodocs"><img src="https://raw.githubusercontent.com/urstrulyrammukesh/metrodocs/main/docs/screens/banner.jpg" alt="MetroDocs: every PDF and image tool, right in your browser" width="90%"></a></p>
+<p align="center"><a href="https://github.com/urstrulyrammukesh/metrodocs"><img src="assets/metrodocs-banner.jpg" alt="MetroDocs: every PDF and image tool, right in your browser" width="90%"></a></p>
 
 <p align="center"><b>31 free PDF and image tools that run in your browser</b>: merge, split, organize, compress, page numbers, passport photos, signatures and KB-size resizing. No sign-up, no uploads. <a href="https://urstrulyrammukesh.github.io/metrodocs/">Try it live</a></p>
 
@@ -95,6 +96,12 @@ flowchart LR
   <img src="https://raw.githubusercontent.com/urstrulyrammukesh/metrodocs/main/docs/screens/2-organize.jpg" width="40%" alt="MetroDocs Organize PDF tool">
   <img src="https://raw.githubusercontent.com/urstrulyrammukesh/metrodocs/main/docs/screens/3-passport.jpg" width="40%" alt="MetroDocs passport photo maker">
 </p>
+
+## 🌦️ Mausam at a glance
+
+<p align="center"><a href="https://urstrulyrammukesh.github.io/mausam/"><img src="assets/mausam-banner.jpg" alt="Mausam: live weather in 3D for any city on Earth" width="90%"></a></p>
+
+<p align="center"><b>Live weather for any place on Earth with a 3D sky that copies the real weather</b>: 48-hour and 10-day forecast, India and US air quality, UV, wind, sunrise, Moon phase and the local time zone. Works offline with the last forecast. <a href="https://urstrulyrammukesh.github.io/mausam/">Try it live</a></p>
 
 ## 🚀 Featured projects
 
