@@ -10,6 +10,7 @@
   <a href="https://ram-mausam.vercel.app/"><img src="https://img.shields.io/badge/Mausam-live-0ea5e9?style=flat-square&logo=icloud&logoColor=white" alt="Mausam live" /></a>
   <a href="https://urstrulyrammukesh.vercel.app/metrodocs/"><img src="https://img.shields.io/badge/MetroDocs-live-5b4ee8?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="MetroDocs live" /></a>
   <a href="https://xeno-olive.vercel.app"><img src="https://img.shields.io/badge/XENO-live%20%C2%B7%20open%20to%20all-9b5cff?style=flat-square&logo=vercel&logoColor=white" alt="XENO live, open to all" /></a>
+  <a href="https://github.com/urstrulyrammukesh/nova"><img src="https://img.shields.io/badge/NOVA-my%20own%20language-e414b4?style=flat-square&logo=python&logoColor=white" alt="NOVA programming language" /></a>
   <a href="https://clinora-cwxu.onrender.com"><img src="https://img.shields.io/badge/Clinora-live-0ea5e9?style=flat-square&logo=render&logoColor=white" alt="Clinora live" /></a>
   <a href="https://urstrulyrammukesh.vercel.app/#projects"><img src="https://img.shields.io/badge/tinygit-project-334155?style=flat-square&logo=git&logoColor=white" alt="tinygit" /></a>
   <a href="https://urstrulyrammukesh.vercel.app/#projects"><img src="https://img.shields.io/badge/log--analyzer-project-334155?style=flat-square&logo=python&logoColor=white" alt="log-analyzer" /></a>
@@ -52,69 +53,59 @@
 - 🤝 Member of the **Training & Placement Cell**, NIT Srinagar
 - 📍 Srinagar, Jammu & Kashmir, India
 
-## 🏥 Clinora at a glance
+## ✨ Projects at a glance
 
-<p align="center"><a href="https://clinora-cwxu.onrender.com"><img src="assets/shots/clinora-banner.jpg" alt="Clinora" width="90%"></a></p>
-
-<p align="center">
-  <img src="assets/shots/clinora-1-website.jpg" width="58%" alt="Clinora website">
-  <img src="assets/shots/clinora-4-app.jpg" width="22%" alt="Clinora phone app">
-</p>
-
-```mermaid
-flowchart LR
-    P([👩 Patient]) --> F[🔍 Find a verified doctor] --> B[📅 Book · 💳 pay]
-    B --> V{Visit}
-    V -->|clinic| Q[🎫 Live queue token]
-    V -->|video| C[📹 Video visit]
-    Q & C --> RX[💊 Prescription] --> R[⏰ Reminders · 📁 records]
-```
-
-## 🛡️ ETHAN at a glance
-
-<p align="center"><a href="https://urstrulyrammukesh.vercel.app/#projects"><img src="assets/shots/ethan-ethan-hero.jpg" alt="ETHAN · Urban Security Grid" width="90%"></a></p>
-
-<p align="center"><b>Security command centre for government and city teams</b>: threat radar, incidents, camera oversight and a digital forensics engine, behind Argon2id sign-in, 5 roles and a hash-chained audit log.</p>
-
-<p align="center">
-  <a href="https://urstrulyrammukesh.vercel.app/#projects"><img src="assets/shots/ethan-ethan-forensics.jpg" width="58%" alt="ETHAN digital forensics: evidence integrity"></a>
-  <img src="assets/shots/ethan-01-login.jpg" width="26%" alt="ETHAN sign-in page">
-</p>
-
-## 🚇 MetroDocs at a glance
-
-<p align="center"><a href="https://urstrulyrammukesh.vercel.app/metrodocs/"><img src="assets/metrodocs-banner.jpg" alt="MetroDocs: every PDF and image tool, right in your browser" width="90%"></a></p>
-
-<p align="center"><b>31 free PDF and image tools that run in your browser</b>: merge, split, organize, compress, page numbers, passport photos, signatures and KB-size resizing. No sign-up, no uploads. <a href="https://urstrulyrammukesh.vercel.app/metrodocs/">Try it live</a></p>
-
-<p align="center">
-  <a href="https://urstrulyrammukesh.vercel.app/metrodocs/"><img src="assets/shots/metrodocs-1-home.jpg" width="58%" alt="MetroDocs home page"></a>
-  <img src="assets/shots/metrodocs-5-mobile.jpg" width="22%" alt="MetroDocs on a phone">
-</p>
-
-<p align="center">
-  <img src="assets/shots/metrodocs-2-organize.jpg" width="40%" alt="MetroDocs Organize PDF tool">
-  <img src="assets/shots/metrodocs-3-passport.jpg" width="40%" alt="MetroDocs passport photo maker">
-</p>
-
-## 🌦️ Mausam at a glance
-
-<p align="center"><a href="https://ram-mausam.vercel.app/"><img src="assets/mausam-banner.jpg" alt="Mausam: live weather in 3D for any city on Earth" width="90%"></a></p>
-
-<p align="center"><b>Live weather for any place on Earth with a 3D sky that copies the real weather</b>: 48-hour and 10-day forecast, India and US air quality, UV, wind, sunrise, Moon phase and the local time zone. Works offline with the last forecast. <a href="https://ram-mausam.vercel.app/">Try it live</a></p>
-
-## 💬 XENO at a glance
-
-<p align="center"><a href="https://xeno-olive.vercel.app"><img src="assets/xeno-banner.jpg" alt="XENO: private messaging, designed around your control" width="90%"></a></p>
-
-<p align="center"><b>A privacy-first messenger</b>: chats, groups with roles, 24-hour stories, themes, invite links, an encrypted offline outbox and SHIELD, a security centre that tells the truth. End-to-end encryption with MLS (Rust → WebAssembly) is in beta for 1:1 chats.<br>
-<a href="https://xeno-olive.vercel.app"><b>🚀 Open XENO and make an account</b></a> · <a href="https://urstrulyrammukesh.vercel.app/xeno.html">Tour</a> · <a href="https://urstrulyrammukesh.vercel.app/assets/XENO-Book.pdf">📘 Read the book</a></p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://clinora-cwxu.onrender.com"><img src="assets/cards/clinora.jpg" alt="Clinora" width="100%"></a><br>
+<b>🏥 Clinora</b> · <sub>founder</sub><br>
+<sub>Book real doctors, video visits, prescriptions, reminders, clinic queues and encrypted health records. Security-audited, with 2FA.</sub><br>
+<a href="https://clinora-cwxu.onrender.com">Live demo</a> · <a href="https://urstrulyrammukesh.vercel.app/clinora.html">How it's built</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://urstrulyrammukesh.vercel.app/nova.html"><img src="assets/cards/nova.jpg" alt="NOVA: a programming language I built from scratch" width="100%"></a><br>
+<b>✨ NOVA</b> · <sub>my own programming language</sub><br>
+<sub>Lexer, parser, type checker, interpreter and formatter in pure Python, errors that explain themselves, a VS Code extension and 186 tests.</sub><br>
+<a href="https://github.com/urstrulyrammukesh/nova">Code</a> · <a href="https://urstrulyrammukesh.vercel.app/nova.html">Tour</a> · <a href="https://urstrulyrammukesh.vercel.app/assets/NOVA-Book.pdf">📘 Book (PDF)</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://urstrulyrammukesh.vercel.app/#projects"><img src="assets/cards/ethan.jpg" alt="ETHAN · Urban Security Grid" width="100%"></a><br>
+<b>🛡️ ETHAN</b> · <sub>security platform</sub><br>
+<sub>Command centre for city teams: threat radar, incidents, camera oversight and a forensics engine. Argon2id sign-in, 5 roles, hash-chained audit log.</sub><br>
+<a href="https://urstrulyrammukesh.vercel.app/#projects">About</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://xeno-olive.vercel.app"><img src="assets/cards/xeno.jpg" alt="XENO: private messaging" width="100%"></a><br>
+<b>💬 XENO</b> · <sub>live · open to all</sub><br>
+<sub>Privacy-first messenger: groups, stories, encrypted offline outbox and SHIELD. MLS end-to-end encryption (Rust → WebAssembly) in beta.</sub><br>
+<a href="https://xeno-olive.vercel.app">Open XENO</a> · <a href="https://urstrulyrammukesh.vercel.app/xeno.html">Tour</a> · <a href="https://urstrulyrammukesh.vercel.app/assets/XENO-Book.pdf">📘 Book (PDF)</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://urstrulyrammukesh.vercel.app/metrodocs/"><img src="assets/cards/metrodocs.jpg" alt="MetroDocs: PDF and image tools in your browser" width="100%"></a><br>
+<b>🚇 MetroDocs</b> · <sub>31 free tools</sub><br>
+<sub>Merge, split, compress, passport photos, signatures and exact KB resizing, all in your browser. No sign-up, no uploads.</sub><br>
+<a href="https://urstrulyrammukesh.vercel.app/metrodocs/">Try it live</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://ram-mausam.vercel.app/"><img src="assets/cards/mausam.jpg" alt="Mausam: live weather in 3D" width="100%"></a><br>
+<b>🌦️ Mausam</b> · <sub>live weather</sub><br>
+<sub>Any place on Earth, with a 3D sky that copies the real weather: 48-hour and 10-day forecast, air quality, UV and Moon phase.</sub><br>
+<a href="https://ram-mausam.vercel.app/">Try it live</a>
+</td>
+</tr>
+</table>
 
 ## 🚀 Featured projects
 
 | Project | Description | Stack |
 |---------|-------------|-------|
 | [**Clinora**](https://clinora-cwxu.onrender.com) · *Founder* | Health platform: book real doctors with online payment, video visits & printable prescriptions, reminders by push/SMS/WhatsApp, encrypted health records, clinic queues & teams, WhatsApp assistant, smart map with travel times & live location, 139 languages · security audit (9 fixes), 2FA, 45 tests, CodeQL | HTML · JavaScript · Python · AI |
+| [**NOVA**](https://github.com/urstrulyrammukesh/nova) · *[tour](https://urstrulyrammukesh.vercel.app/nova.html)* | My own programming language, built from scratch in pure Python: indentation-based syntax, strong types with inference, errors with line, column and a hint, modules, files and JSON; lexer, recursive-descent parser, checker, tree-walking interpreter, formatter, REPL, VS Code extension (.vsix) and 186 tests; [free 60-page book (PDF)](https://urstrulyrammukesh.vercel.app/assets/NOVA-Book.pdf) | Python · zero dependencies |
 | [**ETHAN · Urban Security Grid**](https://urstrulyrammukesh.vercel.app/#projects) · *security platform* | Security command centre for government and city teams: CISA/NVD threat radar, asset register, incidents, camera oversight and a digital forensics engine (SHA-256 evidence, read-only storage, chain of custody); Argon2id sign-in, 5 roles, hash-chained audit log, 108 tests · authorized use only | Python · FastAPI · React |
 | [**Pet Rescue Obby**](https://www.roblox.com/games/92687375362911/Pet-rescue-obby) · *[play on Roblox](https://www.roblox.com/games/92687375362911/Pet-rescue-obby)* | My first Roblox game: a 12-stage obby where rescued pets follow you and give powers; course built from code at runtime (snowballs, rising lava, low gravity, dark cave), coins and a pet-skin shop, daily rewards, Hard Mode, global leaderboards, DataStore saving | Luau · Roblox |
 | [**MetroDocs**](https://urstrulyrammukesh.vercel.app/metrodocs/) · *[live](https://urstrulyrammukesh.vercel.app/metrodocs/)* | 31 free PDF and image tools in the browser: merge, split, organize, compress, page numbers, protect and unlock with your own password, passport photos, signatures and exact KB-size resizing; files never leave the device | React · pdf-lib · PDF.js |
