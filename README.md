@@ -47,6 +47,11 @@
 
 ## 🧑‍💻 About me
 
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/contrib/terminal-light.svg">
+  <img src="assets/contrib/terminal-dark.svg" alt="Animated terminal: whoami, focus, projects, LeetCode stats" width="100%">
+</picture></p>
+
 - 🎓 B.Tech in **Computer Science & Engineering** at **National Institute of Technology (NIT) Srinagar**
 - 🔐 **Aspiring Cybersecurity Engineer**: learning networking, Linux, web application security (OWASP Top 10) and Capture The Flag (CTF) challenges
 - 🏥 **Founder & Developer of [Clinora](https://clinora-cwxu.onrender.com)**, a health platform to book real doctors, video visits, prescriptions, reminders, encrypted health records and a smart map with live location sharing · 🔍 [security-audited](https://clinora-cwxu.onrender.com) with two-factor login · 📄 [Read the Clinora paper (PDF)](https://clinora-cwxu.onrender.com)
@@ -160,6 +165,11 @@ I'm working towards a career in cybersecurity, and I track everything in **[cybe
 - **Web security:** the OWASP Top 10 (SQL injection, XSS, broken authentication)
 - **Practice:** Capture The Flag (CTF) challenges and hands-on security labs
 
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/contrib/cyber-light.svg">
+  <img src="assets/contrib/cyber-dark.svg" alt="Cybersecurity progress: 18 TryHackMe rooms, 15 CyberDefenders labs, 1 HTB Sherlock" width="100%">
+</picture></p>
+
 ## 🧩 LeetCode
 
 I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.com/u/urstrulyrammukesh96/)** in C++ and Python. My solutions with tests live in **[Leetcode-](https://urstrulyrammukesh.vercel.app/#projects)**.
@@ -250,5 +260,10 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
   <a href="https://www.youtube.com/@urstrulyrammukeshz"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="https://x.com/UrstrulyrammukZ"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
+
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/contrib/wave-light.svg">
+  <img src="assets/contrib/wave-dark.svg" alt="Animated contribution-square wave" width="100%">
+</picture></p>
 
 <p align="center"><i>Ram Mukesh Yadav · CSE @ NIT Srinagar · Aspiring Cybersecurity Engineer · always learning, always building</i></p>
