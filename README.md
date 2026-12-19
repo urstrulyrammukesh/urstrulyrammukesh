@@ -9,6 +9,11 @@
   <img src="assets/contrib/banner-dark.svg" alt="Ram Mukesh written in animated GitHub contribution squares" width="100%">
 </picture></p>
 
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/contrib/avatar-light.svg">
+  <img src="assets/contrib/avatar-dark.svg" alt="Pixel-art wizard avatar assembling square by square" width="100%">
+</picture></p>
+
 <p align="center"><b>⚡ Quick links</b><br>
   <a href="https://ram-depshield.vercel.app/"><img src="https://img.shields.io/badge/DepShield-live-22c55e?style=flat-square&logo=github&logoColor=white" alt="DepShield live" /></a>
   <a href="https://ram-eureka3d.vercel.app/"><img src="https://img.shields.io/badge/Eureka3D-live-8b5cf6?style=flat-square&logo=threedotjs&logoColor=white" alt="Eureka3D live" /></a>
@@ -45,6 +50,11 @@
 
 <p align="center"><img src="assets/hud-motion.gif" width="100%" alt="Surveillance HUD screens in motion" /></p>
 
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/contrib/sec-about-light.svg">
+  <img src="assets/contrib/sec-about-dark.svg" alt="" width="100%">
+</picture></p>
+
 ## 🧑‍💻 About me
 
 <p align="center"><picture>
@@ -62,6 +72,11 @@
 - 🌱 Learning web development, system design and open source
 - 🤝 Member of the **Training & Placement Cell**, NIT Srinagar
 - 📍 Srinagar, Jammu & Kashmir, India
+
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/contrib/sec-glance-light.svg">
+  <img src="assets/contrib/sec-glance-dark.svg" alt="" width="100%">
+</picture></p>
 
 ## ✨ Projects at a glance
 
@@ -110,6 +125,11 @@
 </tr>
 </table>
 
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/contrib/sec-featured-light.svg">
+  <img src="assets/contrib/sec-featured-dark.svg" alt="" width="100%">
+</picture></p>
+
 ## 🚀 Featured projects
 
 | Project | Description | Stack |
@@ -132,12 +152,22 @@
 | [**log-analyzer**](https://urstrulyrammukesh.vercel.app/#projects) | Blue-team tool: finds brute force, scanners, SQL injection, XSS and Log4Shell in web & SSH logs, mapped to MITRE ATT&CK | Python · Security |
 | [**Leetcode-**](https://urstrulyrammukesh.vercel.app/#projects) | 557 LeetCode and DSA solutions in Python across 14 topics plus 19 SQL solutions, each with its own tests (run by GitHub Actions) | Python · SQL |
 
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/contrib/sec-skills-light.svg">
+  <img src="assets/contrib/sec-skills-dark.svg" alt="" width="100%">
+</picture></p>
+
 ## 🛠️ Skills
 
 - **Languages:** Python, Rust, HTML, CSS, JavaScript, TypeScript
 - **Core CS:** Data Structures & Algorithms, Object-Oriented Programming
 - **Security tools:** Nmap, Burp Suite, Wireshark, Linux, OSINT
 - **Tools:** Git, GitHub, VS Code
+
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/contrib/sec-education-light.svg">
+  <img src="assets/contrib/sec-education-dark.svg" alt="" width="100%">
+</picture></p>
 
 ## 🎓 Education
 
@@ -149,12 +179,22 @@
 | 📗 **Class 10** | 71.8% · Bright Way Academy, Dhani Bazar, near Gorakhpur, Uttar Pradesh |
 | 💻 **Advanced Computer Course** | June 2022 to June 2023 |
 
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/contrib/sec-roadmap-light.svg">
+  <img src="assets/contrib/sec-roadmap-dark.svg" alt="" width="100%">
+</picture></p>
+
 ## 🗺️ Learning roadmap (Dec 2026 → 2030)
 
 My full plan for **DSA from zero to advanced** and **cybersecurity / ethical hacking**: phases, must-solve LeetCode problems, tools, practice sites and certifications.
 
 - 📄 Read it here: **[ROADMAP.md](ROADMAP.md)**
 - ✅ Interactive version with progress tracking: **[urstrulyrammukesh.vercel.app/roadmap.html](https://urstrulyrammukesh.vercel.app/roadmap.html)**
+
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/contrib/sec-cyber-light.svg">
+  <img src="assets/contrib/sec-cyber-dark.svg" alt="" width="100%">
+</picture></p>
 
 ## 🔐 Cybersecurity journey
 
@@ -168,6 +208,11 @@ I'm working towards a career in cybersecurity, and I track everything in **[cybe
 <p align="center"><picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/contrib/cyber-light.svg">
   <img src="assets/contrib/cyber-dark.svg" alt="Cybersecurity progress: 18 TryHackMe rooms, 15 CyberDefenders labs, 1 HTB Sherlock" width="100%">
+</picture></p>
+
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/contrib/sec-leetcode-light.svg">
+  <img src="assets/contrib/sec-leetcode-dark.svg" alt="" width="100%">
 </picture></p>
 
 ## 🧩 LeetCode
@@ -184,6 +229,11 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
 </picture></p>
 
 <p align="center"><img src="assets/hud-strip.svg" width="100%" alt="" /></p>
+
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/contrib/sec-achievements-light.svg">
+  <img src="assets/contrib/sec-achievements-dark.svg" alt="" width="100%">
+</picture></p>
 
 ## 🏆 Achievements & badges
 
@@ -237,6 +287,11 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
 
 <p align="center">Also completed the <b>2026 Spring Sprint</b> quest (9/9) · <a href="https://urstrulyrammukesh.vercel.app/#projects">576 LeetCode solutions</a> · <a href="https://app.hackthebox.com/public/users/2666941">Hack The Box profile</a> · <a href="https://tryhackme.com/p/urstrulyrammukesh">TryHackMe profile</a></p>
 
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/contrib/sec-ghstats-light.svg">
+  <img src="assets/contrib/sec-ghstats-dark.svg" alt="" width="100%">
+</picture></p>
+
 ## 📊 GitHub stats
 
 <p align="center">
@@ -246,6 +301,11 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=urstrulyrammukesh&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
+
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/contrib/sec-connect-light.svg">
+  <img src="assets/contrib/sec-connect-dark.svg" alt="" width="100%">
+</picture></p>
 
 ## 🤝 Connect with me
 
