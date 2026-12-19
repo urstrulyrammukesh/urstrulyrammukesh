@@ -1,8 +1,8 @@
 <div align="center">
 
 <p align="center"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/contrib/banner-light.svg">
-  <img src="assets/contrib/banner-dark.svg" alt="Ram Mukesh written in animated red contribution squares" width="100%">
+  <source media="(prefers-color-scheme: light)" srcset="assets/contrib/hero-light.svg">
+  <img src="assets/contrib/hero-dark.svg" alt="Ram Mukesh: a pixel portrait resolving square by square next to the name in big red squares" width="100%">
 </picture></p>
 
 <h1 align="center">Hi, I'm Ram 👋</h1>
