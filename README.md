@@ -1,9 +1,6 @@
 <div align="center">
 
-<p align="center"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/contrib/hero-light.svg">
-  <img src="assets/contrib/hero-dark.svg" alt="Pixel portrait that lands red and melts into colour, next to the name Ram Mukesh in big red squares" width="100%">
-</picture></p>
+<p align="center"><img src="assets/hud-banner-anime.svg" alt="Ram Mukesh Yadav: Founder @ Clinora, CSE @ NIT Srinagar, cybersecurity" width="100%"></p>
 
 <h1 align="center">Hi, I'm Ram 👋</h1>
 <h3 align="center">Founder @ Clinora · CSE student · Aspiring Cybersecurity Engineer 🔐 · Python · DSA · Web Development</h3>
@@ -32,6 +29,8 @@
 </p>
 
 </div>
+
+<p align="center"><img src="assets/hud-motion.gif" width="100%" alt="Surveillance HUD screens in motion" /></p>
 
 <p align="center"><picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/contrib/timeline-light.svg">
@@ -101,38 +100,7 @@
 
 I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.com/u/urstrulyrammukesh96/)** in C++ and Python. My solutions with tests live in **[Leetcode-](https://urstrulyrammukesh.vercel.app/#projects)**.
 
-<p align="center"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/contrib/sec-featured-light.svg">
-  <img src="assets/contrib/sec-featured-dark.svg" alt="" width="100%">
-</picture></p>
-
-<p align="center"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/contrib/projects-light.svg">
-  <img src="assets/contrib/projects-dark.svg" alt="Project cards" width="100%">
-</picture></p>
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [**Clinora**](https://clinora-cwxu.onrender.com) · *Founder* | Health platform: book real doctors with online payment, video visits & printable prescriptions, reminders by push/SMS/WhatsApp, encrypted health records, clinic queues & teams, WhatsApp assistant, smart map with travel times & live location, 139 languages · security audit (9 fixes), 2FA, 45 tests, CodeQL | HTML · JavaScript · Python · AI |
-| [**NOVA**](https://github.com/urstrulyrammukesh/nova) · *[tour](https://urstrulyrammukesh.vercel.app/nova.html)* | My own programming language, built from scratch in pure Python: indentation-based syntax, strong types with inference, errors with line, column and a hint, modules, files and JSON; lexer, recursive-descent parser, checker, tree-walking interpreter, formatter, REPL, VS Code extension (.vsix) and 186 tests; [free 60-page book (PDF)](https://urstrulyrammukesh.vercel.app/assets/NOVA-Book.pdf) | Python · zero dependencies |
-| [**ETHAN · Urban Security Grid**](https://urstrulyrammukesh.vercel.app/#projects) · *security platform* | Security command centre for government and city teams: CISA/NVD threat radar, asset register, incidents, camera oversight and a digital forensics engine (SHA-256 evidence, read-only storage, chain of custody); Argon2id sign-in, 5 roles, hash-chained audit log, 108 tests · authorized use only | Python · FastAPI · React |
-| [**Pet Rescue Obby**](https://www.roblox.com/games/92687375362911/Pet-rescue-obby) · *[play on Roblox](https://www.roblox.com/games/92687375362911/Pet-rescue-obby)* | My first Roblox game: a 12-stage obby where rescued pets follow you and give powers; course built from code at runtime (snowballs, rising lava, low gravity, dark cave), coins and a pet-skin shop, daily rewards, Hard Mode, global leaderboards, DataStore saving | Luau · Roblox |
-| [**MetroDocs**](https://urstrulyrammukesh.vercel.app/metrodocs/) · *[live](https://urstrulyrammukesh.vercel.app/metrodocs/)* | 31 free PDF and image tools in the browser: merge, split, organize, compress, page numbers, protect and unlock with your own password, passport photos, signatures and exact KB-size resizing; files never leave the device | React · pdf-lib · PDF.js |
-| [**Eureka3D**](https://ram-eureka3d.vercel.app/) · *[live demo](https://ram-eureka3d.vercel.app/)* | Snap a maths or physics question and see it solved with an interactive 3D model: solids, surfaces, curves, vectors and physics simulations. Plus a space explorer: fly to planets, 11 galaxies and Voyager, walk on the Moon and Mars, replay Chandrayaan-3, design and launch a rocket, see tonight's sky from your city, ride a light beam, and meet 80 space scientists A to Z; 4K image export | JavaScript · three.js |
-| [**XENO**](https://urstrulyrammukesh.vercel.app/xeno.html) · *[live · open to all](https://xeno-olive.vercel.app/signup)* | Privacy-first messaging app: chats, groups with roles, 24-hour stories, offline outbox sealed with AES-GCM, invite links, SHIELD security centre; MLS end-to-end encryption (OpenMLS in Rust → WebAssembly) in beta for 1:1 chats; 98 app tests + 17 Rust protocol tests; [book (PDF)](https://urstrulyrammukesh.vercel.app/assets/XENO-Book.pdf) | TypeScript · Next.js · Supabase · Rust |
-| [**Mausam**](https://ram-mausam.vercel.app/) · *[live demo](https://ram-mausam.vercel.app/)* | Live weather for any place on Earth with a 3D sky that copies the real weather (Sun position, clouds, rain, snow, fog, lightning, wind); 48-hour and 10-day forecast, air quality, UV, sunrise and Moon phase; works offline with the last forecast | JavaScript · three.js · Open-Meteo |
-| [**DepShield**](https://ram-depshield.vercel.app/) · *[live](https://ram-depshield.vercel.app/)* | Free dependency vulnerability scanner: drop a requirements.txt, package.json, package-lock.json or go.mod and see every package with a known CVE, its severity and the exact version that fixes it | JavaScript · OSV.dev |
-| [**tinygit**](https://urstrulyrammukesh.vercel.app/#projects) | My own Git written from scratch in Python: real blobs, trees, commits and branches that the real `git` can read; tested against git on every push | Python · Git internals |
-| [**ai-dev-toolbox**](https://urstrulyrammukesh.vercel.app/#projects) | 11 open-source AI developer tools (LLMLingua, Repomix, MarkItDown, Browser Use, llama.cpp, REA and more) with what each does and how to start | AI · Tools |
-| [**declassified-intel-archive**](https://urstrulyrammukesh.vercel.app/#projects) | Officially declassified intelligence records (CIA, FBI, NSA, MI5, MI6, GCHQ): where each agency publishes them, an index of 2,709 JFK 2025 records, sample PDFs and a downloader | Python · CSV |
-| [**cyberdefenders-writeups**](https://urstrulyrammukesh.vercel.app/#projects) | Blue-team write-ups for CyberDefenders labs: Yellow RAT and Red Stealer (threat intel), 15 questions solved, each answer explained step by step with IOCs and MITRE ATT&CK | Threat Intel · VirusTotal |
-| [**learning-from-the-greats**](https://urstrulyrammukesh.vercel.app/#projects) | Notes from studying 25 top GitHub creators, 11 original project ideas built from their lessons, and **tinychat**: a small, secure-by-default chat server with tests | Python · asyncio |
-| [**cybersecurity-journey**](https://urstrulyrammukesh.vercel.app/#projects) | My path into cybersecurity: networking, Linux and OWASP notes, lab log, CTF write-ups, a password strength checker and a security-headers grader | Python · Security |
-| [**log-analyzer**](https://urstrulyrammukesh.vercel.app/#projects) | Blue-team tool: finds brute force, scanners, SQL injection, XSS and Log4Shell in web & SSH logs, mapped to MITRE ATT&CK | Python · Security |
-| [**Leetcode-**](https://urstrulyrammukesh.vercel.app/#projects) | 557 LeetCode and DSA solutions in Python across 14 topics plus 19 SQL solutions, each with its own tests (run by GitHub Actions) | Python · SQL |
-
-<details>
-<summary><b>▸ project screenshots</b></summary>
+## ✨ Projects at a glance
 
 <table>
 <tr>
@@ -179,7 +147,27 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
 </tr>
 </table>
 
-</details>
+## 🚀 Featured projects
+
+| Project | Description | Stack |
+|---------|-------------|-------|
+| [**Clinora**](https://clinora-cwxu.onrender.com) · *Founder* | Health platform: book real doctors with online payment, video visits & printable prescriptions, reminders by push/SMS/WhatsApp, encrypted health records, clinic queues & teams, WhatsApp assistant, smart map with travel times & live location, 139 languages · security audit (9 fixes), 2FA, 45 tests, CodeQL | HTML · JavaScript · Python · AI |
+| [**NOVA**](https://github.com/urstrulyrammukesh/nova) · *[tour](https://urstrulyrammukesh.vercel.app/nova.html)* | My own programming language, built from scratch in pure Python: indentation-based syntax, strong types with inference, errors with line, column and a hint, modules, files and JSON; lexer, recursive-descent parser, checker, tree-walking interpreter, formatter, REPL, VS Code extension (.vsix) and 186 tests; [free 60-page book (PDF)](https://urstrulyrammukesh.vercel.app/assets/NOVA-Book.pdf) | Python · zero dependencies |
+| [**ETHAN · Urban Security Grid**](https://urstrulyrammukesh.vercel.app/#projects) · *security platform* | Security command centre for government and city teams: CISA/NVD threat radar, asset register, incidents, camera oversight and a digital forensics engine (SHA-256 evidence, read-only storage, chain of custody); Argon2id sign-in, 5 roles, hash-chained audit log, 108 tests · authorized use only | Python · FastAPI · React |
+| [**Pet Rescue Obby**](https://www.roblox.com/games/92687375362911/Pet-rescue-obby) · *[play on Roblox](https://www.roblox.com/games/92687375362911/Pet-rescue-obby)* | My first Roblox game: a 12-stage obby where rescued pets follow you and give powers; course built from code at runtime (snowballs, rising lava, low gravity, dark cave), coins and a pet-skin shop, daily rewards, Hard Mode, global leaderboards, DataStore saving | Luau · Roblox |
+| [**MetroDocs**](https://urstrulyrammukesh.vercel.app/metrodocs/) · *[live](https://urstrulyrammukesh.vercel.app/metrodocs/)* | 31 free PDF and image tools in the browser: merge, split, organize, compress, page numbers, protect and unlock with your own password, passport photos, signatures and exact KB-size resizing; files never leave the device | React · pdf-lib · PDF.js |
+| [**Eureka3D**](https://ram-eureka3d.vercel.app/) · *[live demo](https://ram-eureka3d.vercel.app/)* | Snap a maths or physics question and see it solved with an interactive 3D model: solids, surfaces, curves, vectors and physics simulations. Plus a space explorer: fly to planets, 11 galaxies and Voyager, walk on the Moon and Mars, replay Chandrayaan-3, design and launch a rocket, see tonight's sky from your city, ride a light beam, and meet 80 space scientists A to Z; 4K image export | JavaScript · three.js |
+| [**XENO**](https://urstrulyrammukesh.vercel.app/xeno.html) · *[live · open to all](https://xeno-olive.vercel.app/signup)* | Privacy-first messaging app: chats, groups with roles, 24-hour stories, offline outbox sealed with AES-GCM, invite links, SHIELD security centre; MLS end-to-end encryption (OpenMLS in Rust → WebAssembly) in beta for 1:1 chats; 98 app tests + 17 Rust protocol tests; [book (PDF)](https://urstrulyrammukesh.vercel.app/assets/XENO-Book.pdf) | TypeScript · Next.js · Supabase · Rust |
+| [**Mausam**](https://ram-mausam.vercel.app/) · *[live demo](https://ram-mausam.vercel.app/)* | Live weather for any place on Earth with a 3D sky that copies the real weather (Sun position, clouds, rain, snow, fog, lightning, wind); 48-hour and 10-day forecast, air quality, UV, sunrise and Moon phase; works offline with the last forecast | JavaScript · three.js · Open-Meteo |
+| [**DepShield**](https://ram-depshield.vercel.app/) · *[live](https://ram-depshield.vercel.app/)* | Free dependency vulnerability scanner: drop a requirements.txt, package.json, package-lock.json or go.mod and see every package with a known CVE, its severity and the exact version that fixes it | JavaScript · OSV.dev |
+| [**tinygit**](https://urstrulyrammukesh.vercel.app/#projects) | My own Git written from scratch in Python: real blobs, trees, commits and branches that the real `git` can read; tested against git on every push | Python · Git internals |
+| [**ai-dev-toolbox**](https://urstrulyrammukesh.vercel.app/#projects) | 11 open-source AI developer tools (LLMLingua, Repomix, MarkItDown, Browser Use, llama.cpp, REA and more) with what each does and how to start | AI · Tools |
+| [**declassified-intel-archive**](https://urstrulyrammukesh.vercel.app/#projects) | Officially declassified intelligence records (CIA, FBI, NSA, MI5, MI6, GCHQ): where each agency publishes them, an index of 2,709 JFK 2025 records, sample PDFs and a downloader | Python · CSV |
+| [**cyberdefenders-writeups**](https://urstrulyrammukesh.vercel.app/#projects) | Blue-team write-ups for CyberDefenders labs: Yellow RAT and Red Stealer (threat intel), 15 questions solved, each answer explained step by step with IOCs and MITRE ATT&CK | Threat Intel · VirusTotal |
+| [**learning-from-the-greats**](https://urstrulyrammukesh.vercel.app/#projects) | Notes from studying 25 top GitHub creators, 11 original project ideas built from their lessons, and **tinychat**: a small, secure-by-default chat server with tests | Python · asyncio |
+| [**cybersecurity-journey**](https://urstrulyrammukesh.vercel.app/#projects) | My path into cybersecurity: networking, Linux and OWASP notes, lab log, CTF write-ups, a password strength checker and a security-headers grader | Python · Security |
+| [**log-analyzer**](https://urstrulyrammukesh.vercel.app/#projects) | Blue-team tool: finds brute force, scanners, SQL injection, XSS and Log4Shell in web & SSH logs, mapped to MITRE ATT&CK | Python · Security |
+| [**Leetcode-**](https://urstrulyrammukesh.vercel.app/#projects) | 557 LeetCode and DSA solutions in Python across 14 topics plus 19 SQL solutions, each with its own tests (run by GitHub Actions) | Python · SQL |
 
 <p align="center"><picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/contrib/sec-cyber-light.svg">
