@@ -4,6 +4,11 @@
 <h3 align="center">Founder @ Clinora · CSE student · Aspiring Cybersecurity Engineer 🔐 · Python · DSA · Web Development</h3>
 <p align="center">🌐 <a href="https://urstrulyrammukesh.vercel.app"><b>urstrulyrammukesh.vercel.app</b></a></p>
 
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/contrib/banner-light.svg">
+  <img src="assets/contrib/banner-dark.svg" alt="Ram Mukesh written in animated GitHub contribution squares" width="100%">
+</picture></p>
+
 <p align="center"><b>⚡ Quick links</b><br>
   <a href="https://ram-depshield.vercel.app/"><img src="https://img.shields.io/badge/DepShield-live-22c55e?style=flat-square&logo=github&logoColor=white" alt="DepShield live" /></a>
   <a href="https://ram-eureka3d.vercel.app/"><img src="https://img.shields.io/badge/Eureka3D-live-8b5cf6?style=flat-square&logo=threedotjs&logoColor=white" alt="Eureka3D live" /></a>
@@ -162,6 +167,11 @@ I solve Data Structures & Algorithms problems on **[LeetCode](https://leetcode.c
 <p align="center">
   <a href="https://leetcode.com/u/urstrulyrammukesh96/"><img src="https://leetcard.jacoblin.cool/urstrulyrammukesh96?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" /></a>
 </p>
+
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/contrib/stats-light.svg">
+  <img src="assets/contrib/stats-dark.svg" alt="LeetCode progress: 475 solved, 137 easy, 260 medium, 78 hard" width="100%">
+</picture></p>
 
 <p align="center"><img src="assets/hud-strip.svg" width="100%" alt="" /></p>
 
