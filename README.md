@@ -292,6 +292,8 @@ My full plan for **DSA from zero to advanced** and **cybersecurity / ethical hac
   <a href="https://www.instagram.com/urstrulyrammukesh"><img src="https://img.shields.io/badge/Instagram-ff3b42?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1c1111" alt="Instagram" /></a>
   <a href="https://www.youtube.com/@urstrulyrammukeshz"><img src="https://img.shields.io/badge/YouTube-ff3b42?style=for-the-badge&logo=youtube&logoColor=white&labelColor=1c1111" alt="YouTube" /></a>
   <a href="https://x.com/UrstrulyrammukZ"><img src="https://img.shields.io/badge/X-ff3b42?style=for-the-badge&logo=x&logoColor=white&labelColor=1c1111" alt="X" /></a>
+  <a href="https://t.me/Urstrulyrammukesh"><img src="https://img.shields.io/badge/Telegram-ff3b42?style=for-the-badge&logo=telegram&logoColor=white&labelColor=1c1111" alt="Telegram" /></a>
+  <a href="https://www.snapchat.com/add/urstrulayrram"><img src="https://img.shields.io/badge/Snapchat-ff3b42?style=for-the-badge&logo=snapchat&logoColor=white&labelColor=1c1111" alt="Snapchat" /></a>
 </p>
 
 <p align="center"><i>Ram Mukesh Yadav · CSE @ NIT Srinagar · Aspiring Cybersecurity Engineer · always learning, always building</i></p>
