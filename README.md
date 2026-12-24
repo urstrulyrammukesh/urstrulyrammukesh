@@ -7,6 +7,7 @@
 <p align="center">🌐 <a href="https://urstrulyrammukesh.vercel.app"><b>urstrulyrammukesh.vercel.app</b></a></p>
 
 <p align="center"><b>⚡ Quick links</b><br>
+  <a href="https://urstrulyrammukesh.vercel.app/edward/"><img src="https://img.shields.io/badge/EDWARD-security%20tools%20%C2%B7%20live-ff3b42?style=flat-square&logo=android&logoColor=white&labelColor=1c1111" alt="EDWARD, security tools, live" /></a>
   <a href="https://ram-depshield.vercel.app/"><img src="https://img.shields.io/badge/DepShield-live-ff3b42?style=flat-square&logo=github&logoColor=white&labelColor=1c1111" alt="DepShield live" /></a>
   <a href="https://ram-eureka3d.vercel.app/"><img src="https://img.shields.io/badge/Eureka3D-live-ff3b42?style=flat-square&logo=threedotjs&logoColor=white&labelColor=1c1111" alt="Eureka3D live" /></a>
   <a href="https://ram-mausam.vercel.app/"><img src="https://img.shields.io/badge/Mausam-live-ff3b42?style=flat-square&logo=icloud&logoColor=white&labelColor=1c1111" alt="Mausam live" /></a>
